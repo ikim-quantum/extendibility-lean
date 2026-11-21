@@ -8,6 +8,10 @@ The purpose is to verify selected main results, such as the isomorphism theorem.
 
 Start with the eight-page [result guide](lean-paper-guide.pdf). It maps the main results, including nonemptiness of the information convex sets of a bridge (Theorem 9.11), reverse extendibility for scaled standard configurations (Theorem 9.13) and merging for the standard merging configurations (Theorem 9.16), to manuscript labels and exact Lean declarations, and explains the qualifications for regular homotopies, finite domains, general balls and annuli, smooth replacement, and global circuit invariance. For the subsequent proofs of uniqueness on general immersed balls, global circuit invariance with overlapping commuting gates, and the results in Sections 8–11, see the [updated theorem-by-theorem coverage notes](docs/later-sections.md).
 
+![Module dependency graph of the formalization, with the main results of the paper and the classical theorems it uses marked](dependency-graph.png)
+
+The graph shows the modules of the project and of the bundled QICLean library, colored by subject, with the main results of the paper marked. A [PDF version](dependency-graph.pdf) is included.
+
 ## Contents
 
 | Path | Contents |
@@ -16,6 +20,7 @@ Start with the eight-page [result guide](lean-paper-guide.pdf). It maps the main
 | `cmi/` | Original finite-dimensional conditional-mutual-information exercise from proved strong subadditivity |
 | `vendor/QICLean/` | Pinned QICLean source snapshot, including its Apache-2.0 license; generated caches are excluded |
 | `lean-paper-guide.pdf` | Main results, their connection to the paper, and limits of the correspondence |
+| `dependency-graph.pdf`, `dependency-graph.png` | Module dependency graph with the main results marked |
 | `docs/build_results_guide.py` | Editable source for the PDF; requires ReportLab |
 | `validation/` | Publication build records and theorem-specific axiom reports |
 | `source-manifest.json` | SHA-256 hashes and original relative locations of all included Lean source files |
