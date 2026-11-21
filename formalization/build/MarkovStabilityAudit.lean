@@ -1,0 +1,7 @@
+import ExtendibilityPaper.Quantum.MarkovStabilityTypes
+#print axioms ExtendibilityPaper.isSSAEquality_rightEndpointMap
+#print axioms ExtendibilityPaper.isSSAEquality_leftEndpointMap
+#print axioms ExtendibilityPaper.isMarkov_rightEndpointMap
+#print axioms ExtendibilityPaper.isMarkov_leftEndpointMap
+#print axioms ExtendibilityPaper.isMarkov_iff_isSSAEquality
+#print axioms ExtendibilityPaper.isMarkov_reverseTripartiteTypes

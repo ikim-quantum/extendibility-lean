@@ -1,0 +1,432 @@
+⚠ [8031/8075] Replayed QuantumInfo.ForMathlib.Matrix
+warning: QuantumInfo/ForMathlib/Matrix.lean:12:7: 'Mathlib.LinearAlgebra.Matrix.HermitianFunctionalCalculus' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.NormNum.GCD
+
+
+Note: This linter can be disabled with `set_option linter.deprecated.module false`
+warning: QuantumInfo/ForMathlib/Matrix.lean:1330:48: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [Algebra.algebraMap_eq_smul_one,̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Matrix.lean:1553:14: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = Bᴴ * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+⚠ [8032/8075] Replayed QuantumInfo.ForMathlib.IsMaximalSelfAdjoint
+warning: QuantumInfo/ForMathlib/IsMaximalSelfAdjoint.lean:6:7: 'Mathlib.Analysis.Matrix' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Matrix.Normed
+
+
+Note: This linter can be disabled with `set_option linter.deprecated.module false`
+⚠ [8040/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.Inner
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:246:13: This simp argument is unused:
+  hC
+
+Hint: Omit it from the simp argument list.
+  simp [̵ ̵h̵C̵,̵ ̵h̵D̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵ ̵]̵[̲h̲D̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:246:17: This simp argument is unused:
+  hD
+
+Hint: Omit it from the simp argument list.
+  simp [̵ ̵h̵C̵,̵ ̵h̵D̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵ ̵]̵[̲h̲C̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:272:17: This simp argument is unused:
+  LinearMap.mem_ker
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵e̵m̵_̵k̵e̵r̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵t̵o̵E̵u̵c̵l̵i̵d̵e̵a̵n̵L̵i̵n̵,̵[̲M̲a̲t̲r̲i̲x̲.̲t̲o̲E̲u̲c̲l̲i̲d̲e̲a̲n̲L̲i̲n̲,̲ Matrix.toLpLin_apply, Matrix.mulVec_mulVec] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:498:4: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+  ̵  ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵star_one,
+  ̲  ̲ ̲ ̲one_mul, Finset.sum_ite_eq', Finset.mem_univ, ↑reduceIte,
+  ̵  ̵ ̵ ̵map_one, Finset.sum_const,
+  ̲  ̲ ̲ ̲Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:498:22: This simp argument is unused:
+  star_one
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, s̵t̵a̵r̵_̵one,̵ ̵o̵n̵e̵_mul, Finset.sum_ite_eq', Finset.mem_univ, ↑reduceIte,
+  ̵  ̵ ̵ ̵map_one,
+  ̲  ̲ ̲ ̲Finset.sum_const, Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:498:32: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, star_one, o̵n̵e̵_̵m̵u̵l̵,̵ ̵Finset.sum_ite_eq', Finset.mem_univ, ↑reduceIte,
+  ̵  ̵ ̵ ̵map_one,
+  ̲  ̲ ̲ ̲Finset.sum_const, Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:498:41: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, star_one, one_mul, Finset.s̵u̵m_̵i̵t̵e_̵e̵q̵'̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵me̵m̵_univ, ↑reduceIte,
+  ̵  ̵ ̵ ̵map_one, Finset.sum_const,
+  ̲  ̲ ̲ ̲Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:498:61: This simp argument is unused:
+  Finset.mem_univ
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, star_one, one_mul, Finset.sum_ite_eq', F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵v̵,̵ ̵↑reduceIte,
+  ̵  ̵ ̵ ̵map_one, Finset.sum_const,
+  ̲  ̲ ̲ ̲Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:499:4: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, star_one, one_mul, Finset.sum_ite_eq', Finset.mem_univ, ↑reduceIte,
+      m̵a̵p̵_̵o̵n̵e̵,̵ ̵Finset.sum_const, Finset.card_univ, smul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Inner.lean:499:49: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [inner_def, mat_one, Matrix.one_apply, Matrix.trace, Matrix.diag_apply,
+      Matrix.mul_apply, star_one, one_mul, Finset.sum_ite_eq', Finset.mem_univ, ↑reduceIte,
+  ̵  ̵ ̵ ̵map_one,
+  ̲  ̲ ̲ ̲Finset.sum_const, Finset.card_univ, s̵mul_e̵q̵_̵m̵u̵l̵,̵ ̵m̵u̵l̵_̵one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8041/8075] Replayed QuantumInfo.ForMathlib.Isometry
+warning: QuantumInfo/ForMathlib/Isometry.lean:291:15: `Matrix.ofLp_toEuclideanLin_apply` has been deprecated: Use `Matrix.ofLp_toLpLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} {R : Type u_4} [inst : Fintype n] [inst_1 : DecidableEq n] [inst_2 : CommRing R]
+    (p q : ENNReal) (A : Matrix m n R) (x : WithLp p (n → R)), (((toLpLin p q) A) x).ofLp = (toLin' A) x.ofLp
+instead of
+  ∀ {𝕜 : Type u_3} [inst : RCLike 𝕜] {m : Type u_7} {n : Type u_8} [inst_1 : Fintype n] [inst_2 : DecidableEq n]
+    (M : Matrix m n 𝕜) (v : EuclideanSpace 𝕜 n), ((toEuclideanLin M) v).ofLp = M *ᵥ v.ofLp
+warning: QuantumInfo/ForMathlib/Isometry.lean:530:189: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲,̲
+  ̲  ̲ ̲ ̲dotProduct, Finset.mul_sum _ _ _, mul_assoc, m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵ ̵]̵m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:532:58: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp +decide [ ̵Matrix.mul_apply, mul_assoc, mul_comm, m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵Finset.mul_sum _ _ _, Finset.sum_mul ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:532:73: This simp argument is unused:
+  Finset.mul_sum _ _ _
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ mul_assoc, mul_comm, mul_left_comm, F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵ ̵_̵ ̵_̵ ̵_̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵ ̵]̵F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:536:30: This simp argument is unused:
+  Finset.mul_sum _ _ _
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵i̵n̵n̵e̵r̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵ ̵_̵ ̵_̵ ̵_̵,̵[̲i̲n̲n̲e̲r̲,̲ mul_assoc, mul_comm, m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵ ̵]̵m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:536:52: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [ ̵inner, Finset.mul_sum _ _ _, mul_a̵s̵s̵o̵c,̵ ̵m̵u̵l̵_̵c̵omm, mul_left_comm ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:536:63: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [ ̵inner, Finset.mul_sum _ _ _, mul_assoc, mul_c̵o̵m̵m̵,̵ ̵m̵u̵l_̵l̵eft_comm ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:536:73: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵i̵n̵n̵e̵r̵,̵[̲i̲n̲n̲e̲r̲,̲ Finset.mul_sum _ _ _, mul_assoc, m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵ ̵]̵m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:547:13: `Matrix.toEuclideanLin_apply` has been deprecated: Use `Matrix.toLpLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} {R : Type u_4} [inst : Fintype n] [inst_1 : DecidableEq n] [inst_2 : CommRing R]
+    (p q : ENNReal) (M : Matrix m n R) (v : WithLp p (n → R)), ((toLpLin p q) M) v = WithLp.toLp q (M *ᵥ v.ofLp)
+instead of
+  ∀ {𝕜 : Type u_3} [inst : RCLike 𝕜] {m : Type u_7} {n : Type u_8} [inst_1 : Fintype n] [inst_2 : DecidableEq n]
+    (M : Matrix m n 𝕜) (v : EuclideanSpace 𝕜 n), (toEuclideanLin M) v = WithLp.toLp 2 (M *ᵥ v.ofLp)
+warning: QuantumInfo/ForMathlib/Isometry.lean:569:47: This simp argument is unused:
+  h_simp2
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵h̵i̵j̵,̵ ̵h̵_̵s̵i̵m̵p̵2̵ ̵]̵[̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:572:44: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵ ̵m̵u̵l̵_̵c̵o̵m̵m̵,̵[̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ mul_left_comm, Finset.mul_sum _ _ _̵ ̵]̵_̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:575:55: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵m̵u̵l̵_̵c̵o̵m̵m̵,̵[̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ Finset.mul_sum _ _ _̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵ ̵]̵_̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:576:59: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [ ̵mul_assoc, mul_c̵o̵m̵m̵,̵ ̵m̵u̵l_̵l̵eft_comm, Finset.mul_sum _ _ _ ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/Isometry.lean:576:84: This simp argument is unused:
+  Finset.mul_sum _ _ _
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵[̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ mul_comm, m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵ ̵_̵ ̵_̵ ̵_̵ ̵]̵m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8042/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.NonSingular
+warning: QuantumInfo/ForMathlib/HermitianMat/NonSingular.lean:103:10: This simp argument is unused:
+  WithLp.toLp
+
+Hint: Omit it from the simp argument list.
+  simp [̵W̵i̵t̵h̵L̵p̵.̵t̵o̵L̵p̵]̵ ̵at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8044/8075] Replayed QuantumInfo.ForMathlib.Unitary
+warning: QuantumInfo/ForMathlib/Unitary.lean:25:20: `unitary.mem_iff` has been deprecated: Use `Unitary.mem_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mem_iff` to `Unitary.mem_iff x`).
+warning: QuantumInfo/ForMathlib/Unitary.lean:30:20: `unitary.mem_iff` has been deprecated: Use `Unitary.mem_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mem_iff` to `Unitary.mem_iff x`).
+warning: QuantumInfo/ForMathlib/Unitary.lean:71:4: declaration uses `sorry`
+⚠ [8046/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.Proj
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:97:35: This simp argument is unused:
+  LinearMap.toMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵M̵a̵t̵r̵i̵x̵.̵v̵e̵c̵M̵u̵l̵V̵e̵c̵,̵ ̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵_̵a̵p̵p̵l̵y̵ ̵]̵[̲M̲a̲t̲r̲i̲x̲.̲v̲e̲c̲M̲u̲l̲V̲e̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:104:51: This simp argument is unused:
+  EuclideanSpace.inner_single_right
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵+̵d̵e̵c̵i̵d̵e̵ ̵[̵ ̵i̵n̵n̵e̵r̵,̵ ̵E̵u̵c̵l̵i̵d̵e̵a̵n̵S̵p̵a̵c̵e̵.̵i̵n̵n̵e̵r̵_̵s̵i̵n̵g̵l̵e̵_̵r̵i̵g̵h̵t̵ ̵]̵s̲i̲m̲p̲ ̲+̲d̲e̲c̲i̲d̲e̲ ̲[̲i̲n̲n̲e̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:105:102: This simp argument is unused:
+  LinearMap.toMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵_̵a̵p̵p̵l̵y̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵ ̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵ ̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:105:128: This simp argument is unused:
+  Matrix.mulVec
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵_̵a̵p̵p̵l̵y̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵ ̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵ ̵]̵[̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲t̲o̲M̲a̲t̲r̲i̲x̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:105:143: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵_̵a̵p̵p̵l̵y̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵ ̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵ ̵]̵[̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲t̲o̲M̲a̲t̲r̲i̲x̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:105:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:120:8: Try this:
+  [apply] exact ker_orthogonal_eq_support A
+info: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:127:8: Try this:
+  [apply] exact (mem_ker_iff_mulVec_zero A ((H A).eigenvectorBasis i)).mpr h_eigenvector_zero
+info: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:130:8: Try this:
+  [apply] exact Eq.symm (OrthonormalBasis.sum_repr' (H A).eigenvectorBasis x)
+info: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:139:6: Try this:
+  [apply] exact PiLp.ext_iff
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:132:96: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵h̵i̵,̵ ̵h̵_̵o̵r̵t̵h̵o̵g̵o̵n̵a̵l̵_̵z̵e̵r̵o̵_̵e̵i̵g̵e̵n̵v̵a̵l̵u̵e̵s̵[̲h̲_̲o̲r̲t̲h̲o̲g̲o̲n̲a̲l̲_̲z̲e̲r̲o̲_̲e̲i̲g̲e̲n̲v̲a̲l̲u̲e̲s̲
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲i h̵i̵ ̵]̵h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:137:130: This simp argument is unused:
+  Matrix.mulVec_smul
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵h̵i̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵_̵s̵m̵u̵l̵ ̵]̵[̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuantumInfo/ForMathlib/HermitianMat/Proj.lean:144:42: This simp argument is unused:
+  Subtype.ext_iff
+
+Hint: Omit it from the simp argument list.
+  simp +decide [̵ ̵O̵r̵t̵h̵o̵n̵o̵r̵m̵a̵l̵,̵ ̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵ ̵]̵[̲O̲r̲t̲h̲o̲n̲o̲r̲m̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8047/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.LogExp
+warning: QuantumInfo/ForMathlib/HermitianMat/LogExp.lean:139:4: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = B.conjTranspose * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+⚠ [8049/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.Rpow
+warning: QuantumInfo/ForMathlib/HermitianMat/Rpow.lean:666:6: declaration uses `sorry`
+warning: QuantumInfo/ForMathlib/HermitianMat/Rpow.lean:684:6: declaration uses `sorry`
+⚠ [8051/8075] Replayed QuantumInfo.ForMathlib.HermitianMat.Schatten
+info: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:49:4: Try this:
+  [apply] (expose_names; exact Matrix.eigenvalues_conjTranspose_mul_self_nonneg A x)
+info: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:50:4: Try this:
+  [apply] (expose_names; exact Matrix.eigenvalues_conjTranspose_mul_self_nonneg A x)
+warning: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:45:37: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all +decide [̵ ̵m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵ ̵]̵[̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:102:49: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:100:53: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: QuantumInfo/ForMathlib/HermitianMat/Schatten.lean:132:77: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [8053/8075] Replayed QuantumInfo.ForMathlib.MatrixNorm.TraceNorm
+warning: QuantumInfo/ForMathlib/MatrixNorm/TraceNorm.lean:164:8: declaration uses `sorry`
+⚠ [8054/8075] Replayed QuantumInfo.ForMathlib.SionMinimax
+warning: QuantumInfo/ForMathlib/SionMinimax.lean:11:7: 'Mathlib.Topology.Semicontinuous' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Topology.MetricSpace.Bounded
+
+
+Note: This linter can be disabled with `set_option linter.deprecated.module false`
+⚠ [8061/8075] Replayed QuantumInfo.Finite.CPTPMap.MatrixMap
+warning: QuantumInfo/Finite/CPTPMap/MatrixMap.lean:124:4: declaration uses `sorry`
+warning: QuantumInfo/Finite/CPTPMap/MatrixMap.lean:362:21: declaration uses `sorry`
+⚠ [8062/8075] Replayed QuantumInfo.Finite.CPTPMap.Unbundled
+warning: QuantumInfo/Finite/CPTPMap/Unbundled.lean:356:6: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = B.conjTranspose * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+warning: QuantumInfo/Finite/CPTPMap/Unbundled.lean:358:6: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = B.conjTranspose * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+warning: QuantumInfo/Finite/CPTPMap/Unbundled.lean:599:22: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = B.conjTranspose * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+warning: QuantumInfo/Finite/CPTPMap/Unbundled.lean:766:8: declaration uses `sorry`
+⚠ [8065/8075] Replayed QuantumInfo.Finite.CPTPMap.CPTP
+warning: QuantumInfo/Finite/CPTPMap/CPTP.lean:362:4: declaration uses `sorry`
+warning: QuantumInfo/Finite/CPTPMap/CPTP.lean:367:8: declaration uses `sorry`
+⚠ [8066/8075] Replayed QuantumInfo.Finite.CPTPMap.Dual
+warning: QuantumInfo/Finite/CPTPMap/Dual.lean:36:8: declaration uses `sorry`
+warning: QuantumInfo/Finite/CPTPMap/Dual.lean:48:8: declaration uses `sorry`
+warning: QuantumInfo/Finite/CPTPMap/Dual.lean:57:10: `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` has been deprecated: Use `CStarAlgebra.nonneg_iff_eq_star_mul_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A] [inst_2 : TopologicalSpace A]
+    [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A] [inst_6 : IsScalarTower ℝ A A]
+    [StarOrderedRing A] [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [NonnegSpectrumClass ℝ A]
+    [IsTopologicalRing A] [T2Space A] {a : A}, 0 ≤ a ↔ ∃ b, a = star b * b
+instead of
+  ∀ {𝕜 : Type u_1} {n : Type u_2} [inst : RCLike 𝕜] [inst_1 : Fintype n] {A : Matrix n n 𝕜},
+    A.PosSemidef ↔ ∃ B, A = Bᴴ * B
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.posSemidef_iff_eq_conjTranspose_mul_self` to `CStarAlgebra.nonneg_iff_eq_star_mul_self x`).
+Build completed successfully (8075 jobs).

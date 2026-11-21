@@ -1,0 +1,6 @@
+'ExtendibilityPaper.Geometry.colorable_of_degree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.colorable_of_degree_le_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.exists_independent_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.exists_separated_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.exists_separated_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.exists_disjoint_ball_layers' depends on axioms: [propext, Classical.choice, Quot.sound]

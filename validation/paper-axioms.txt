@@ -1,0 +1,1731 @@
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_catalog_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteConfigurationExteriorRecovery.exists_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteConfigurationExteriorRecovery.hasExteriorRecovery_of_extendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.raw_recipe_extendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.larger_micro_all_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.larger_micro_thickness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.larger_micro_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.larger_recipe_exists_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargerMicroRecovery.exists_larger_micro_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_catalog_recovery_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_recovery_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_recovery_guard_at_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.configuration_extendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargeSmoothRecovery.uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LargeSmoothRecovery.exists_uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_nativeHostEmbeddedPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameRelative.Reference.exists_workingScalePath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskGoodTripleRecovery.extendible_of_annulus_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SourceGoodTripleRecovery.extendible_of_annulus_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskGoodTripleReadoutGeometry.upperGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskGoodTripleReadoutGeometry.lowerGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskOriginalSourceCopyGeometry.copyGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SourceFiniteRecovery.CopyGeometry.extendible_of_window_readout_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Transport.AtlasTransport.imagePath_preserves_predicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostOuterPullbackReference_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.MainLargeSmoothScales.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.TameRelative.Reference.exists_outerEnlargement_embedded_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostMotionTameFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostMotion_point_selected_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostOuterEnlargementReparametrization_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_all_outer_guarded_readout_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostAmplificationData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameSelectedEmbeddedReferencePath.path_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_guarded_readout_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothHoledBallOuterEnlargement.boundaryReparametrization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerEnlargementConfinedPath_fixed_closed_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerEnlargementConfinedPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostFlapTameFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostPoint_confinedCollarPlacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostBasePlacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_embedded_endpoint_path_with_dataGuard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameSelectedEmbeddedReference.channel_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_uniform_inducedNormal_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_uniform_tame_unitInterval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHoles_roundifiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.patchReadoutHoles_roundifiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.smoothedUpperReadout_roundRelativePaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.smoothedLowerReadout_roundRelativePaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothRoundTerminalReparametrization.point_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostFlapDeformation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHostFlapDeformation_fixedCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.smoothedUpperReadoutReferenceCommonScale_region_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.smoothedLowerReadoutReferenceCommonScale_region_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskSourceCopyGeometry.copyGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskCompletedSourceCopies.completed_sources_eq_on_G' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskCompletedSourceCopies.completed_sources_ne_on_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothRoundIsotopy.Roundifiable.exists_prescribed_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothRoundIsotopy.exists_prescribed_relative_path_all_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_local_parametric_normal_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.completedUpperReadoutIntoHostCompletion_isClosedEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.completedLowerReadoutIntoHostCompletion_isClosedEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.completedHostReadoutClosedCollar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostReference_region_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostIntoCompletion_isClosedEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostIntoCompletion_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHost_isTame_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostNormalCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostOuterBoundary_extendedMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostInwardOffset_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHost_curvatureBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostUnitNormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_round_terminal_relative_path_all_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevel.roundSublevel_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevel.roundSublevel_normalMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevel.normal_roundSublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_isTame_of_compact_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_inducedNormal_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_restored_relative_path_all_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_fixedSource_amplification_all_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameRelative.Reference.restore_confined_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_restored_relative_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_initial_restored_relative_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.normalLift_image_mem_nhds_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.WorkingCollar.contMDiffOn_signedNormalTube_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleHoles_relative_shrink_commonOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleUpperHole_guarded_relative_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleLowerHole_guarded_relative_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleUpperHoleBallHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleLowerHoleBallHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleUpperAmbientHomeomorph_image_cthickening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleUpperAmbientHomeomorph_image_thickening_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleLowerAmbientHomeomorph_image_thickening_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleHostImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.compactSpace_regularCompatibleHostBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleUpperHoledImmersion_isTame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleLowerHoledImmersion_isTame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.regularCompatibleCommonHoledImmersion_isTame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.RoundHoledBallReparametrization.boundaryReparametrization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.RoundHoledBallReparametrization.physicalMap_sourceDiffeomorph_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.RoundWideAnnulusRecovery.exists_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_uniform_closed_normal_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingHoledBall.exists_reference_at_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_amplified_relative_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_uniform_normal_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_local_smooth_normal_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConfinedDilation.postcomposeFamily_fixed_closedCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedLevel.exists_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_fixedSource_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphAmplifiedHoledBall.exists_fixedSource_amplified_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_thinHole_relative_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_regularCompatibleLowerHole_relative_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_thinHole_guarded_relative_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.normalCoordinateBoundary_mem_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_local_normal_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConfinedDilation.isotopy_one_symm_eventuallyEq_at_core_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.CompactFamilyDilationPlacement.confined_isotopy_fixed_outer_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevel.fderiv_normal_eq_of_eventuallyEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevel.scaledLevel_normalMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConfinedDilation.level_normalMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.exists_uniform_inducedNormal_curvatureBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.inducedNormalValue_inverse_ray_depth_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.HalfSpaceLocalInverse.exists_halfSpace_inward_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConfinedDilation.isotopy_one_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConfinedDilation.isotopy_eqOn_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.postcompose_curvatureBound_of_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.collarParameterPiecewiseDilation_symm_preimage_depth_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.localDilation_isTame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.confinedDilationPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameRelative.Region.confinedDilationPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.CompactChartBallShrink.diffeomorph_tsupport_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_fixed_neighborhood_contraction_isotopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.patchContraction_image_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.CompactFamilyTubeInjectivity.exists_uniform_slice_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphTransportedLevel.isCompact_locus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevelFamily.exists_pos_bound_fderiv_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.CompactSupportedFamilySeparation.exists_uniform_image_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothLevelFamily.exists_injOn_open_augmentedMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingLevelTube.exists_uniform_currentLevel_normalMap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphTransportedLevel.exists_uniform_curvatureRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingHoledBall.exists_uniform_tame_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothSublevelAmbientDiffeomorph.boundaryReparametrization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.contMDiff_postcompose_boundary_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingHoledBall.exists_uniform_fixedSource_tame_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothHoledBall.exists_relativeReference_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingHoledBall.exists_fixedSource_tame_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphMovingHoledBall.exists_relative_tame_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.DoubledCompactSource.closedWindowHomeomorph_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.OneSidedSeamModel.compactWindowHomeomorph_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothGraphShear.frontier_closed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothOneSidedSeam.contDiff_coordinate_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_actual_equator_outerFrontier_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NearestPoint.fderiv_infDist_nested_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.compatible_common_level_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.completedCompatibleReadoutClosedCollar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.completedActualCompatibleReadoutClosedCollar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.compatibleExteriorWindowHomeomorph_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.compatible_holesAtRadius_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.CompatibleSmoothingScale.budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.fderiv_compatibleLowerFunctionAtRadius_eq_original_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.half_le_norm_fderiv_compatibleLower_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.isCompact_regularCompatibleLowerHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedHalfSpaceAtlas.AtlasData.isBoundaryPoint_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.IsTame.similarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.continuous_similarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.similarity_completedMap_selectedWitness_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.dilationPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_amplified_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.amplifyPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameTransport.exists_comparison_of_smaller_scale_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_confined_hemisphere_isotopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_confined_hemisphere_neighborhood_shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.patchShrink_image_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.equatorOpenChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.contDiffOn_equatorOpenChart_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.OneSidedFlatProfile.exists_scaled_derivative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.OneSidedFlatProfile.exists_global_scaled_derivative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiffeomorphFamilyInverse.contDiff_inverse_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.patchShrinkIsotopy_image_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_outerBall_hemisphere_neighborhood_isotopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.inducedNormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.InnerNormalCollar.contMDiff_inducedNormal_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.contDiffOn_inverse_of_bijective_fderivWithin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.OneSidedPositivePart.exists_global_derivative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.canonicalPurification_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.purification_test_on_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.RecoveryFor.on_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.LocallyRecoverable.outputs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.RecoveryFor.of_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.locallyExtendible_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.commonWitnessIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.commonWitness_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Realizes.preserves_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.visibleStates_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.MarkovGluing.merging_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.MarkovGluing.merging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchGeometry.isoOnJointFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchGeometry.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CofinalWitnesses.exists_unique_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.finite_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.CurvatureBound.normalOffset_differential_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Transport.LocalTransport.hasQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BallDataOn.ofFiniteState_isExtendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchCircuit.Circuit.causal_factorization_ancilla' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BallDataOn.circuit_output_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BallDataOn.informationConvexOn_nonempty_of_enclosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.CurvatureBound.exists_uniform_boundaryGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameCollarReconstruction.exists_recovery_on_stateSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_open_completed_embedded_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_open_completed_lift_embedding_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.RoundBallStateFamily.stateSet_nonempty_of_ball_contained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.RoundBallUniqueness.stateSet_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbySourceEmbedding.exists_open_macro_witness_embeddings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameTransportRigidity.Parameters.triangle_on_of_deep_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.exists_uniform_witness_channel_of_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyRestriction.exists_open_host_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.macro_cone_round_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.MainScales.constants_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.TameQueryLocalizationPoint.exists_source_localization_of_active_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameMacroWitness.exists_original_witness_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyChannel.exists_open_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.TameNearbyComparisonPair.exists_open_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameMacroExtension.exists_extension_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyBidirectional.exists_core_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyInverse.backward_forward_of_mainScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyInverseReverse.forward_backward_of_mainScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameNearbyIsomorphism.exists_open_channelIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameAnchoredChannel.exists_macros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.global_state_from_extendible_data_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.TameNearbyChoice.comparison_eqOn_of_macroPreserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.global_state_from_extendible_data_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.TameTransport.hasQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameTransport.hasQuantumHomotopyTransport_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Transport.AtlasTransport.hasQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameTransport.bufferedTransportWithAncilla_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameTransport.hasQuantumHomotopyTransport_smoothFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameProtectedTransport.hasQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameProtectedTransport.hasQuantumHomotopyTransport_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameProtectedTransport.protectedTransport_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameParameterSpace.Point.nonempty_closedFixedNormalCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.TameRelative.Reference.coversFixedBoundaryFamilies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeAtlas.quantumPullback_preservesReadout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.hasPhysicalQuantumHomotopyTransport_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.bufferedRelativeTransport_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.relative_isomorphism_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.relativeTransport_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.relativeTransport_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeTransport.hasPhysicalQuantumHomotopyTransport_smoothFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeFiniteSource.hasPhysicalQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeFiniteSource.exists_uniform_family_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeFiniteSource.nonempty_uniformFamilyGuard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeFiniteSource.exists_common_guard_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TameRelativeFiniteSource.UniformFamilyGuard.hasPhysicalQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.closedBallHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.ballMap_image_strictBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GlobalSource.IsExtendible.ofGlobalState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.GeometricCircuitRecovery.configuration_extendible_of_circuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.OneDimensionalRecovery.point_recipe_exists_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.OneDimensionalRecovery.larger_micro_one_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedStateRecovery.locallyExtendible_iff_doubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SelectedSubsourceAgreement.channel_eq_of_same_fixed_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.SmoothDiskOccurrenceReadout.exists_distinct_C_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FixedAnnulusBufferedUniqueness.exists_recovery_along_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.RoundAnnulus.terminalReference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.RoundAnnulus.exists_standard_terminal_circuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.RoundAnnulusRecovery.exists_terminal_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.RoundAnnulusRecovery.exists_recovery_along_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.gaussMap_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.interiorGaussMap_homotopic_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.not_nullhomotopic_id_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.not_nullhomotopic_id_unitSphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.interiorGaussMap_not_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.mem_interior_iff_not_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.diskSheet_image_eq_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.diskSheetGraphHeight_order_of_sphere_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.dimensionMollification_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.smoothNearIdentityAtScale_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedSheetHeight_boundary_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.nearIdentity_sphere_unique_nearest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedSheetBase_unique_nearest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedEquator_unique_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.exists_codimensionOne_normalFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.normalSheet_image_eq_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.thickenedSmoothedGraphClosedBallHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLensFunction_level_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_level_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedEquator_subset_roundedLens_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLensClosedBallHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_scaled_unique_nearest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_normalMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_normal_shape_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.immersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_subset_cthickening_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.raw_tightened_point_mem_smoothedRoundedLens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothReplacementScales.exists_uniform_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.isTame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.scaled_collarRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.standardRoundedCylinder_radial_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ConvexRadialBoundary.contDiffOn_radius_of_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLensAmbientDiffeomorph_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLensAmbientDiffeomorph_equator_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.rawDiskReparametrizationHomotopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_upper_boundary_near_sheet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedRoundedLens_lower_boundary_near_sheet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.diskEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.diskEmbedding_equator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.diskEmbedding_isTameBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.roundedLensSphereComparison_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedReplacementConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedReplacement_surface_hasReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.smoothedReplacement_equator_hasReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothedRoundedLens.replacementDiskEmbedding_tame_and_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.exists_roundedLensData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.exists_orderedRoundedLensData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.replacement_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.rawPatches_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.rawGraphInterior_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.rawGraphInterior_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.normalizedChart_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.normalizedChart_closedLens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_input_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_discardedSide_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_core_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_support_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_ball_topology' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.configuration_stronger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.NormalizedSmoothReplacement.replacement_configuration_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_uniform_normalized_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.configuration_output_eq_closure_sdiff_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.upperComplement_eq_outerShell_union_closure_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.unitInterval_lowerReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.unitInterval_upperReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.PhysicalSmoothReplacement.diskEmbedding_isTameBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.PhysicalSmoothReplacement.diskEmbedding_equator_hasReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.PhysicalSmoothReplacement.boundary_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.exists_orderedIsometricRoundedLensData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.coordinateInterior_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.coordinateConfiguration_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_uniform_rawRecipe_smoothReplacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.withThickness_configuration_stronger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_uniform_fullWindow_rawRecipe_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_uniform_rawRecipe_smooth_scale_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.rawRecipeSmoothThreshold_le_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.exists_homeomorph_homotopic_gaussMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.gaussMap_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.image_lowerHemisphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.image_upperHemisphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.interior_eq_homotopyInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.interior_eq_linkingInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.mem_interior_iff_not_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.mem_interior_iff_not_nullhomotopic_of_not_mem_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.exists_reparam_homeo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.gaussMap_homotopic_of_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.gaussMap_nullhomotopic_of_unbounded_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.homeo_not_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.homotopyInterior_comp_homeo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.linkingInterior_eq_homotopyInterior_of_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.manuscriptConfigurations_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.manuscriptPairConfiguration_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.range_gluedDiskSphereMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.exists_gaussBoundary_homotopic_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.gaussBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.gaussBoundary_nullhomotopic_of_not_mem_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.interior_image_eq_homotopyInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.interior_image_eq_linkingInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.manuscriptSmoothConfiguration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.manuscriptSmoothConfiguration_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.mem_configuration_C_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.mem_interior_image_iff_not_nullhomotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.not_nullhomotopic_gaussBoundary_of_mem_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskGauss.directionHomeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskGauss.gaussMap_homotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskGauss.sphereParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.buffered_isomorphism_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.family_isomorphism_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.finiteSource_isExtendible_standard_of_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.global_state_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.isReferenceExtendible_standard_of_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.main_isomorphism_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.protected_transport_buffered_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.protected_transport_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.relative_buffered_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.relative_finite_source_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.relative_isomorphism_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.round_ball_unique_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.round_ball_unique_on_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.smoothFamily_isomorphism_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.standardScheduled_subset_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.exists_catalog_recovery_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.exists_manuscript_recovery_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.exists_manuscript_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.exists_uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.larger_micro_all_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.larger_micro_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.larger_micro_thickness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.manuscriptFiniteExtendible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.manuscriptMicroExtendible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.SphereDegree.nullhomotopyIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptNonVacuity.zeroState_manuscriptMicroExtendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptNonVacuity.zeroState_manuscriptReferenceExtendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptNonVacuity.zeroState_manuscriptFiniteExtendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.recoveryFor_pureState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.locallyRecoverable_pureState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.productState_extendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.zeroState_microExtendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GlobalSource.zeroState_isExtendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.GlobalSource.zeroState_isReferenceExtendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.relative_global_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.relative_smoothFamily_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.round_ball_raw_unique_on_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptFrontend.round_ball_unique_zero_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.catalog_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.catalog_exterior_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ManuscriptLargeScale.exists_catalog_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Degree.Coercive.isBounded_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Coercive.of_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.hasCompactSupport_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integrable_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuousOn_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_local_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.finite_preimage_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.setIntegral_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_bump_eq_sum_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_bump_eq_zero_of_not_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_fderiv_apply_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.extDeriv_divForm_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_trace_fderiv_comp_mul_det_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Degree.homExt_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExtHomotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_contDiff_dist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_contDiff_norm_sub_le_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.coercive_of_approx_homExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_mem_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_of_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_mul_integral_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_eq_of_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_bump_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_regular_value_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdegR_eq_of_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_eq_adeg_of_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.TameGrowth.localColor_val_lt_iff' depends on axioms: [propext, Quot.sound]
+'ExtendibilityPaper.Geometry.TameGrowth.localColor_eq' depends on axioms: [propext, Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.boundaryEDist_comm'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.boundaryEDist_triangle'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.exists_local_growth_circuit_of_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.CurvatureBound.exists_local_growth_circuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.GateFamily.coloredPrefix_transforms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.GateFamily.coloredPrefix_gate_property' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.exists_shifted_source_coordinate_prefix_circuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.locallyPurifiable_pairOf_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.pairOf_windowSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.marT_windowSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.traceLeft_groupLeft_regroupUW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_shrink_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_shrink_step_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.marT_regroupG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.pair_iff_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_grow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_grow_step_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.channel_eq_reindex_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.readout_channel_eq_reindex_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.regionPairState_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.round_shrink_A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.round_shrink_A0_of_finiteSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.round_shrink_A0_of_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.dec_jm_of_marT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.RegionPurifiable.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0LargeScale.RegionPurifiable.shrink_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0LargeScale.a0_general_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.eq_decoupledProduct_of_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.decoupledProduct_mem_relFiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.locallyPurifiable_of_relFiber_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.decoupledProduct_mem_witFiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.ReadoutDecoupled.of_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.ReadoutDecoupled.of_image_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.witFiber_subsingleton_regroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.locallyPurifiable_of_paper_witFiber_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.stateSetWithAncilla_eq_witFiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.locallyPurifiable_of_stateSetWithAncilla_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.A0FixedAnnulus.round_locallyPurifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.glue_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.glue_states_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.glue_states_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.boundary_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.boundary_gluing_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.boundary_gluing_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.cmi_eq_zero_of_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.boundary_gluing_of_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.MarkovGluing.gluing_petz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.MarkovGluing.boundary_gluing_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.MarkovGluing.boundary_gluing_core_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.recovery_identity_of_deep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.cmi_eq_zero_of_deep_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.RecoversFromDeep.exists_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.RecoversFromDeep.cmi_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.rightEquiv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.boundary_gluing_of_collar_recoveries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.recoversFromDeep_of_tame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingCollar.collar_recovery_markov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.RecoversFromDeep.congr_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.RecoversFromDeep.of_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.recoversFromDeep_tame_embedded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.mem_pullbackClass_of_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.mem_informationConvexWithAncilla_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.boundary_gluing_of_collar_recoveries_petz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.glued_mem_informationConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BoundaryGluingTame.boundary_gluing_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.gateChannel_restrict_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.gateChannel_restrict_contains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.gateChannel_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LocallyRecoverable.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Gate.extendible_apply_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.extendible_unitary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Layer.extendibleOn_of_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Layer.extendibleOn_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.circuit_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.circuit_invariance_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Layer.purifiableOn_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.circuit_invariance_A0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.purifiableOn_apply_gate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.gateChannel_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.gateChannel_comm_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Gate.apply_comm_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.Layer.ofDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.LocallyRecoverable.transport_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.locallyRecoverable_reindex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.purifiableAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.FiniteLocalAxioms.CircuitInvariance.purifiableOn_iff_locallyPurifiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuit_invariance_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuit_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.GlobalLayer.restrict_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.applyList_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.layer_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.evolve_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuitImage_isCircuitImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.IsCircuitImage.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuit_invariance_globalSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuit_invariance_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.CircuitGlobal.circuit_invariant_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ExistenceSmallCMI.entropy_left_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ExistenceSmallCMI.mutualInfo_le_two_mul_entropy_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ExistenceSmallCMI.existence_small_cmi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchCircuit.extension_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchCircuit.extension_reference_ancilla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.PatchCircuit.extension_reference_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.glueSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.restriction_glue_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.restriction_glue_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.Source.seamAgree_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.isConsistentOn_union_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.exists_consistent_pair_of_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.MarkovDecomposition.exists_markovSectorDecomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.MarkovDecomposition.MarkovSectorDecomposition.mutualInfoAC_state_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.seamAgree_of_vacuum_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.merging_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.ImmersedConstraints.merging_thm_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.TensorExtendible.locallyRecoverable_tensor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.TensorExtendible.locallyExtendible_stack_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.continuousOn_fidelity_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.isCompact_krausCPTP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.exists_channel_attaining_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.exists_channel_attaining_iSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.continuousOn_fidelity_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.exists_recovery_attaining_sup_rotatedPetz'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.exists_recovery_attaining_sup_rotatedPetz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_half_eq_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_half_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_ofReal_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_mul_I_mem_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.norm_cpow_of_re_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.differentiable_cpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.continuous_cpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.norm_cpow_le_of_re_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_eq_of_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_one_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.cpow_kronecker_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.continuousOn_entropyMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.tendsto_conditionalMutualInfo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.conditionalMutualInfo_eq_relEnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.perturb_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.tendsto_conditionalMutualInfo_perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.marginalAB_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.marginalBC_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.marginalB_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.fidelity_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.fidelity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.fidelity_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.fidelity_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.fidelity_unitary_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_unitary_mul_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetz_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetz_isKrausCPTP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetz_recovers_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.continuous_rotatedPetz_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetz_zero_eq_partialTraceRightPetzMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetz_zero_eq_petzChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.rotatedPetzId_isKrausCPTP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.exists_svd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_svd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.norm_trace_mul_le_schattenNorm_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.exists_schattenNorm_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.isGreatest_schattenNorm_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_unitary_diagonal_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.norm_trace_mul_unitary_diagonal_unitary_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.hasDerivAt_cpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.differentiable_wildeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.differentiable_wildeFamily_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.exists_norm_wildeFamily_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.exists_norm_wildeFamily_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.schattenNorm_two_wildeFamily_imag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.traceNorm_wildeFamily_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.hasDerivAt_wildePairing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.norm_wildePairing_le_schattenNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Recovery.wilde_log_schattenNorm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Recovery.neg_two_mul_log_le_relEntGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.hasCompactSupport_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.bumpAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.bump_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.contDiff_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.bump_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.support_bump_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.hasCompactSupport_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.fderiv_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_integrand_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree_eq_signed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree_homeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.brouwerDegree_of_homotopic_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Degree.detD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_detD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_basis_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.volCAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.volCAM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.det_update_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.insertNth_removeNth_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sum_vol_cons_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.divForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.divForm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.hasFDerivAt_divForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.extDeriv_divForm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_trace_fderiv_comp_mul_det_eq_zero_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Degree.Sph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.unitVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.coe_unitVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.extFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.extFam_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.extFam_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.norm_extFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_extFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.norm_homExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.homExt_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_homExt_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.norm_homExt_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_contDiff_norm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.coercive_of_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.exists_regular_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.adeg_eq_sum_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.continuous_detFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.Phi_fderiv_shift_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.hasCompactSupport_conv_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_mul_Phi_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.integral_mul_sub_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.detD_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sphMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sphApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sphApprox_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sphApprox_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.coercive_of_approx_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdegR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdegR_mem_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Degree.sdeg_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.interior_eq_brouwerLinkingInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.brouwerLinkingDegree_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.brouwerPairConfiguration_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.brouwerConfigurations_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.interior_image_eq_brouwerLinkingInterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.SmoothDiskEmbedding.brouwerSmoothConfiguration_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.interior_isBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.HalfLipschitzPair.configuration_isBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.MicroRecipe.halfLipschitzConfigurations_support_isBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.configurations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.pairConfiguration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.smoothConfiguration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.MicroExtendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.FiniteExtendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.configurations_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.smoothConfiguration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.microExtendible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.finiteExtendible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.UniformRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.exists_uniform_tame_smooth_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.exists_recovery_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.exists_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.exists_catalog_recovery_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.exists_catalog_recovery_guard_with_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.larger_micro_of_thickness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.larger_micro_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.pair_extendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.pair_exists_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.larger_micro_thickness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.larger_micro_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerLargerMicroRecovery.larger_micro_all_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.main_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.buffered_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.family_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.smoothFamily_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.global_state_from_extendible_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.round_ball_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.round_ball_unique_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.protected_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.protected_transport_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.relative_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.relative_buffered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.relative_finite_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.BrouwerFrontend.relative_smoothFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

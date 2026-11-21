@@ -1,0 +1,1736 @@
+⚠ [3132/3615] Replayed ExtendibilityPaper.Quantum.MarkovTensor
+warning: ExtendibilityPaper/Quantum/MarkovTensor.lean:17:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.MarkovTensor.single_prod`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovTensor.lean:40:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.MarkovTensor.interchange`:
+  [Fintype B]
+  [DecidableEq B]
+  [Fintype D]
+  [DecidableEq D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [DecidableEq B] [Fintype D] [DecidableEq D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovTensor.lean:64:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.MarkovTensor.discardLeft_apply`:
+  [DecidableEq A]
+  [Fintype B]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [Fintype B] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3515/3950] Replayed ExtendibilityPaper.Quantum.MarkovAudit
+info: ExtendibilityPaper/Quantum/MarkovAudit.lean:22:0: 'ExtendibilityPaper.MarkovGluing.merging_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/MarkovAudit.lean:23:0: 'ExtendibilityPaper.MarkovGluing.merging_cmi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3516/3950] Replayed ExtendibilityPaper.Quantum.MarkovStabilityTypes
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:41:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.encodeTripartite_density`:
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:53:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.encodeFiniteMap_apply`:
+  [DecidableEq C]
+  [DecidableEq D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] [DecidableEq D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:76:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.encodeTripartite_rightEndpointMapTypes`:
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+  [DecidableEq D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] [DecidableEq C] [DecidableEq D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:119:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.encodeTripartite_leftEndpointMapTypes`:
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+  [DecidableEq D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] [DecidableEq C] [DecidableEq D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:160:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.isMarkov_congr`:
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:192:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.reverseTripartiteTypes_reverseTripartiteTypes`:
+  [Fintype A]
+  [DecidableEq A]
+  [Fintype B]
+  [DecidableEq B]
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] [Fintype B] [DecidableEq B] [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/MarkovStabilityTypes.lean:196:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.isMarkov_reverseTripartiteTypes`:
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3521/3950] Replayed ExtendibilityPaper.Quantum.MarkovTypesAudit
+info: ExtendibilityPaper/Quantum/MarkovTypesAudit.lean:24:0: 'ExtendibilityPaper.conditionalMutualInfo_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/MarkovTypesAudit.lean:25:0: 'ExtendibilityPaper.MarkovGluing.exists_uniform_markov_gluing_channel_cmi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3538/3950] Replayed ExtendibilityPaper.Quantum.LocalPurifiabilityAudit
+info: ExtendibilityPaper/Quantum/LocalPurifiabilityAudit.lean:42:0: 'ExtendibilityPaper.locallyPurifiable_iff_a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/LocalPurifiabilityAudit.lean:43:0: 'ExtendibilityPaper.locallyPurifiable_iff_fixedSupportedMarginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/LocalPurifiabilityAudit.lean:44:0: 'ExtendibilityPaper.localPurifiability_equivalences' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4016/4972] Replayed ExtendibilityPaper.Geometry.TameGrowthLiftRegularity
+warning: ExtendibilityPaper/Geometry/TameGrowthLiftRegularity.lean:74:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_hasFDerivWithinAt`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4044/4972] Replayed ExtendibilityPaper.Geometry.TameGrowthGraphRegularity
+warning: ExtendibilityPaper/Geometry/TameGrowthGraphRegularity.lean:84:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.ImmersedRegion.ambientGraph_contDiffOn`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthGraphRegularity.lean:100:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.ImmersedRegion.ambientGraph_hasFDerivWithinAt`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthGraphRegularity.lean:111:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.ImmersedRegion.ambientGraphDerivative_orthogonal`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4068/4972] Replayed ExtendibilityPaper.Geometry.OutwardNormalFamilyCovector
+warning: ExtendibilityPaper/Geometry/OutwardNormalFamilyCovector.lean:15:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.OutwardNormalFamily.dualConormal_inner`:
+  [CompleteSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/OutwardNormalFamilyCovector.lean:86:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.OutwardNormalFamily.operatorNormal_equiv`:
+  [CompleteSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4071/4972] Replayed ExtendibilityPaper.Geometry.OutwardNormalFamilyCoordinates
+warning: ExtendibilityPaper/Geometry/OutwardNormalFamilyCoordinates.lean:14:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.OutwardNormalFamily.tangentCoordChange_collar_snd`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4072/4972] Replayed ExtendibilityPaper.Geometry.OutwardNormalFamilyJoint
+warning: ExtendibilityPaper/Geometry/OutwardNormalFamilyJoint.lean:21:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.contMDiff_normal_joint`:
+  [IsManifold (𝓡∂ d) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4080/4972] Replayed ExtendibilityPaper.Geometry.TameGrowthGraphMargins
+warning: ExtendibilityPaper/Geometry/TameGrowthGraphMargins.lean:93:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4181/4972] Replayed ExtendibilityPaper.Geometry.TameGrowthPartition
+warning: ExtendibilityPaper/Geometry/TameGrowthPartition.lean:78:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.tentTotal_nonneg`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthPartition.lean:83:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.half_radius_le_tentTotal`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthPartition.lean:107:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.partitionWeight_eq_zero_of_le`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthPartition.lean:119:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.tent_partialSum_le_total`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4324/5094] Replayed ExtendibilityPaper.Geometry.RoundAnnulus
+warning: ExtendibilityPaper/Geometry/RoundAnnulus.lean:57:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.dist_physicalMap`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundAnnulus.lean:154:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.boundaryInclusion_injective`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4334/5094] Replayed ExtendibilityPaper.Geometry.RoundAnnulusClosedCollar
+warning: ExtendibilityPaper/Geometry/RoundAnnulusClosedCollar.lean:19:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.continuous_outerClosedCollar`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundAnnulusClosedCollar.lean:23:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.outerClosedCollar_injective`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundAnnulusClosedCollar.lean:47:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.outerClosedCollar_zero`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundAnnulusClosedCollar.lean:56:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.physicalMap_outerClosedCollar`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundAnnulusClosedCollar.lean:63:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundAnnulus.outerClosedCollar_range`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4388/5094] Replayed ExtendibilityPaper.Geometry.TameGrowthRoundEnclosureHeight
+warning: ExtendibilityPaper/Geometry/TameGrowthRoundEnclosureHeight.lean:47:13: This simp argument is unused:
+  normal.norm_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [one_mul, inner_sub_right, real_inner_self_eq_norm_sq, normal.norm_one, one_pow] at hinner
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4391/5094] Replayed ExtendibilityPaper.Quantum.ImmersedBranchWitnessReference
+warning: ExtendibilityPaper/Quantum/ImmersedBranchWitnessReference.lean:56:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.ImmersedConstraints.BallSection.finiteBasisEquiv_eq`:
+  [ProperSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ProperSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4490/5137] Replayed ExtendibilityPaper.Geometry.TameRelativeParameters
+warning: ExtendibilityPaper/Geometry/TameRelativeParameters.lean:150:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameRelative.Reference.coversFixedBoundaryFamilies`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4553/5137] Replayed ExtendibilityPaper.Geometry.WorkingCollarInwardSmooth
+warning: ExtendibilityPaper/Geometry/WorkingCollarInwardSmooth.lean:54:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.contMDiffOn_inwardGraph`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarInwardSmooth.lean:69:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.map_inwardGraph`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4557/5137] Replayed ExtendibilityPaper.Geometry.TameRelativeBuffer
+warning: ExtendibilityPaper/Geometry/TameRelativeBuffer.lean:58:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameRelative.Reference.covers_buffered_fixed_boundary_family`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameRelativeBuffer.lean:78:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameRelative.Reference.covers_jointly_smooth_fixed_boundary_family`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4559/5137] Replayed ExtendibilityPaper.Geometry.TameGrowthCausalEnclosureRound
+warning: ExtendibilityPaper/Geometry/TameGrowthCausalEnclosureRound.lean:162:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ExtendibilityPaper/Geometry/TameGrowthCausalEnclosureRound.lean:162:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4563/5137] Replayed ExtendibilityPaper.Geometry.TameGrowthSourceGateStrip
+warning: ExtendibilityPaper/Geometry/TameGrowthSourceGateStrip.lean:38:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4607/5137] Replayed ExtendibilityPaper.Geometry.TameGrowthStandardRecipe
+warning: ExtendibilityPaper/Geometry/TameGrowthStandardRecipe.lean:163:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Geometry.TameGrowthStandardRecipe.0.ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.local_lens_lower`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/TameGrowthStandardRecipe.lean:167:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Geometry.TameGrowthStandardRecipe.0.ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.local_lens_upper`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4645/5137] Replayed ExtendibilityPaper.Geometry.WorkingCollarTransportedSigned
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:32:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.signedStrip_val`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:37:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.signedStrip_of_nonpos`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:45:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.signedStrip_of_nonneg`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:59:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.inclusion_signedStrip`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:66:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.signedStrip_eq_of_coordinates`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:73:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.continuous_signedStrip`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarTransportedSigned.lean:84:5: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [4647/5137] Replayed ExtendibilityPaper.Geometry.WorkingCollarSignedStripBand
+warning: ExtendibilityPaper/Geometry/WorkingCollarSignedStripBand.lean:21:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.signedChart_image_band_eq_signedStrip_range`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarSignedStripBand.lean:37:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.mem_signedStrip_range_of_not_mem_deepOriginal`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarSignedStripBand.lean:49:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.original_deep_disjoint_signedStrip_range`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [9811/10314] Replayed ExtendibilityPaper.Quantum.FiniteSystemAudit
+info: ExtendibilityPaper/Quantum/FiniteSystemAudit.lean:32:0: 'ExtendibilityPaper.FiniteSystem.restriction_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/FiniteSystemAudit.lean:33:0: 'ExtendibilityPaper.FiniteSystem.recovery_on_union_ancilla' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9812/10314] Replayed ExtendibilityPaper.Quantum.BallDataAudit
+info: ExtendibilityPaper/Quantum/BallDataAudit.lean:22:0: 'ExtendibilityPaper.BallDataOn.finiteMarginal_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/BallDataAudit.lean:23:0: 'ExtendibilityPaper.BallDataOn.reference_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9814/10314] Replayed ExtendibilityPaper.Quantum.FiniteSystemLocalityAudit
+info: ExtendibilityPaper/Quantum/FiniteSystemLocalityAudit.lean:20:0: 'ExtendibilityPaper.FiniteSystem.extendOnUnion_restrict_exterior_ancilla_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9815/10314] Replayed ExtendibilityPaper.Quantum.PatchCausalStepAudit
+info: ExtendibilityPaper/Quantum/PatchCausalStepAudit.lean:21:0: 'ExtendibilityPaper.PatchGeometry.causal_factorization_ancilla_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9817/10314] Replayed ExtendibilityPaper.Quantum.PatchCausalRecoveryAudit
+info: ExtendibilityPaper/Quantum/PatchCausalRecoveryAudit.lean:16:0: 'ExtendibilityPaper.PatchGeometry.causal_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/PatchCausalRecoveryAudit.lean:17:0: 'ExtendibilityPaper.PatchGeometry.causal_reconstruct_ancilla' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9830/10314] Replayed ExtendibilityPaper.Quantum.ImmersedConstraintsAudit
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:80:0: 'ExtendibilityPaper.ImmersedConstraints.Source.occurrenceFintype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:81:0: 'ExtendibilityPaper.ImmersedConstraints.Source.restriction_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:82:0: 'ExtendibilityPaper.ImmersedConstraints.isOpenEmbedding_of_continuous_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:83:0: 'ExtendibilityPaper.ImmersedConstraints.BallSection.occurrenceEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:84:0: 'ExtendibilityPaper.ImmersedConstraints.isConsistentOn_iff_reference_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:85:0: 'ExtendibilityPaper.ImmersedConstraints.mem_informationConvexOn_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:86:0: 'ExtendibilityPaper.ImmersedConstraints.informationConvexOn_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:87:0: 'ExtendibilityPaper.ImmersedConstraints.informationConvexOn_mono_host' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedConstraintsAudit.lean:88:0: 'ExtendibilityPaper.ImmersedConstraints.informationConvex_nonempty_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9832/10314] Replayed ExtendibilityPaper.Transport.Audit
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.Subdivision.action_eq: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.square: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.pathAction_homotopic: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.pathAction_trans: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.pathAction_symm: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.hasQuantumHomotopyTransport: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.pathAction_local: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.quantumHomotopyTransport: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.hasQuantumHomotopyTransport_of_forward: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.pathAction_preserves: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.QuantumHomotopyTransport.onFiber: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.quantumHomotopyTransport_preservesReadout: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.protectedHomotopyTransport: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.protectedHomotopyTransport_toEquiv: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Transport/Audit.lean:5:0: ExtendibilityPaper.Transport.LocalTransport.exists_uniform_protected_transport: [propext, Classical.choice, Quot.sound]
+⚠ [9853/10443] Replayed ExtendibilityPaper.Recovery.ComplexPower
+warning: ExtendibilityPaper/Recovery/ComplexPower.lean:45:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Recovery.ComplexPower.0.ExtendibilityPaper.Recovery.diagonal_split`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Recovery/ComplexPower.lean:143:28: This simp argument is unused:
+  star_eq_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.star_apply, RCLike.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9855/10443] Replayed ExtendibilityPaper.Recovery.EntropyContinuity
+warning: ExtendibilityPaper/Recovery/EntropyContinuity.lean:282:4: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.partialTraceLeft_apply, Matrix.one_apply, Prod.mk.injEq, Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/Recovery/EntropyContinuity.lean:294:4: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.partialTraceLeft_apply, Matrix.add_apply, Matrix.smul_apply, Fintype.card_prod,
+    Nat.cast_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/Recovery/EntropyContinuity.lean:323:19: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mixId, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/Recovery/EntropyContinuity.lean:326:19: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mixId, Prod.ext_iff, and_assoc, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9871/10443] Replayed ExtendibilityPaper.Geometry.OutwardNormalFamilyRegularity
+warning: ExtendibilityPaper/Geometry/OutwardNormalFamilyRegularity.lean:19:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.contDiff_normal_at_fixed_boundary`:
+  [IsManifold (𝓡∂ d) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [9895/10443] Replayed Gametheory.Scarf
+info: Gametheory/Scarf.lean:241:33: Try this:
+  [apply] rwa [h1.2] at hd
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+info: Gametheory/Scarf.lean:246:33: Try this:
+  [apply] rwa [h1.2] at hd
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+⚠ [9896/10443] Replayed Gametheory.Brouwer
+warning: Gametheory/Brouwer.lean:39:34: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:49:45: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:370:14: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:370:37: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:374:33: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:374:33: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:391:42: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:391:42: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:403:32: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:506:40: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:506:63: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:507:65: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:525:38: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:548:23: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:549:46: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:551:55: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:552:46: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:566:34: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:566:57: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:626:34: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:626:57: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:631:87: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:685:122: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:686:83: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:705:65: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:706:53: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:713:48: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:717:48: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:732:83: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:740:81: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:742:81: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:743:46: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer.lean:746:83: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+⚠ [9897/10443] Replayed ExtendibilityPaper.Degree.AnalyticSetup
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:33:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.Coercive.isBounded_preimage`:
+  [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F]
+  [MeasurableSpace F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] [FiniteDimensional ℝ F] [MeasurableSpace F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:46:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.Coercive.of_close`:
+  [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F]
+  [MeasurableSpace F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] [FiniteDimensional ℝ F] [MeasurableSpace F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:46:54: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:62:42: Variable name `hgc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:73:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.continuous_integrand`:
+  [FiniteDimensional ℝ F]
+  [MeasurableSpace F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ F] [MeasurableSpace F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:103:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.Phi_smul`:
+  [FiniteDimensional ℝ F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:136:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.bump_eq`:
+  [BorelSpace F]
+  [μ.IsAddHaarMeasure]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace F] [μ.IsAddHaarMeasure] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Degree/AnalyticSetup.lean:166:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.fderiv_slice`:
+  [FiniteDimensional ℝ F]
+  [MeasurableSpace F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ F] [MeasurableSpace F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9898/10443] Replayed Gametheory.Brouwer_product
+warning: Gametheory/Brouwer_product.lean:15:21: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:18:37: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:48:12: `WellFounded.min_le` has been deprecated: Use `WellFoundedLT.min_le` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.min_le` to `WellFoundedLT.min_le x`).
+
+Hint: Replace the deprecated name:
+  WellFoundedL̲T̲.min_le
+warning: Gametheory/Brouwer_product.lean:224:8: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:220:17: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:229:15: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:253:15: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:375:8: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:362:17: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: Gametheory/Brouwer_product.lean:382:15: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+⚠ [9899/10443] Replayed QICLean.Topology.BrouwerProduct
+warning: QICLean/Topology/BrouwerProduct.lean:33:36: `stdSimplexHomeomorphUnitInterval` has been deprecated: Use `Convexity.StdSimplex.homeomorphI` instead
+
+Note: The updated constant has a different type:
+  Convexity.StdSimplex ℝ (Fin 2) ≃ₜ ↑unitInterval
+instead of
+  ↑(stdSimplex ℝ (Fin 2)) ≃ₜ ↑unitInterval
+⚠ [9908/10443] Replayed ExtendibilityPaper.Degree.MovingBump
+warning: ExtendibilityPaper/Degree/MovingBump.lean:31:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Degree.continuous_detFactor`:
+  [FiniteDimensional ℝ F]
+  [MeasurableSpace F]
+  [BorelSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ F] [MeasurableSpace F] [BorelSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExtendibilityPaper/Degree/MovingBump.lean:120:51: Try this:
+  [apply] abel_nf
+info: ExtendibilityPaper/Degree/MovingBump.lean:174:39: Try this:
+  [apply] abel_nf
+warning: ExtendibilityPaper/Degree/MovingBump.lean:160:40: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9909/10443] Replayed ExtendibilityPaper.Degree.Integrality
+warning: ExtendibilityPaper/Degree/Integrality.lean:87:66: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9910/10443] Built ExtendibilityPaper.Geometry.TameGrowthColoring (9.1s)
+⚠ [9913/10443] Replayed ExtendibilityPaper.Geometry.TameGrowthSourcePacking
+warning: ExtendibilityPaper/Geometry/TameGrowthSourcePacking.lean:36:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ExtendibilityPaper/Geometry/TameGrowthSourcePacking.lean:80:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9915/10443] Replayed ExtendibilityPaper.Geometry.TameGrowthWeights
+warning: ExtendibilityPaper/Geometry/TameGrowthWeights.lean:27:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameGrowth.sum_layerWeight`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9925/10443] Replayed ExtendibilityPaper.Geometry.TameGrowthMacroCausal
+warning: ExtendibilityPaper/Geometry/TameGrowthMacroCausal.lean:79:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.ImmersedRegion.macro_source_gate_strip_subset`:
+  [TopologicalSpace N]
+  [T3Space N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace N] [T3Space N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9942/10443] Replayed ExtendibilityPaper.Geometry.TameGrowthReconstructionCircuit
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:77:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+info: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:78:18: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:99:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+info: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:100:18: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:101:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:78:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:100:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:78:6: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ExtendibilityPaper/Geometry/TameGrowthReconstructionCircuit.lean:100:6: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9960/10443] Replayed ExtendibilityPaper.Quantum.TameQueryLocalizationPoint
+warning: ExtendibilityPaper/Quantum/TameQueryLocalizationPoint.lean:63:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameQueryLocalizationPoint.source_subset_sublevel_of_placed_subset_cut`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9966/10443] Replayed ExtendibilityPaper.Geometry.RoundBallGrowthCircuit
+warning: ExtendibilityPaper/Geometry/RoundBallGrowthCircuit.lean:58:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ExtendibilityPaper/Geometry/RoundBallGrowthCircuit.lean:58:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9967/10443] Replayed ExtendibilityPaper.Geometry.RoundBallTranslate
+info: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:29:52: Try this:
+  [apply] abel_nf
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:23:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.MicroRecipe.thickening_translate`:
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:54:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.MicroRecipe.Configuration.support_translate`:
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:58:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.MicroRecipe.Configuration.input_translate`:
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:62:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.MicroRecipe.Configuration.output_translate`:
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:76:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Geometry.RoundBallTranslate.0.ExtendibilityPaper.Geometry.MicroRecipe.configuration_ext`:
+  [NormedAddCommGroup F]
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup F] [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/RoundBallTranslate.lean:86:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.configurationOfMap_translate`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9968/10443] Replayed ExtendibilityPaper.Geometry.RoundBallGrowthTranslated
+info: ExtendibilityPaper/Geometry/RoundBallGrowthTranslated.lean:28:27: Try this:
+  [apply] abel_nf
+warning: ExtendibilityPaper/Geometry/RoundBallGrowthTranslated.lean:21:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundBall.image_ball_translate`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExtendibilityPaper/Geometry/RoundBallGrowthTranslated.lean:44:27: Try this:
+  [apply] abel_nf
+warning: ExtendibilityPaper/Geometry/RoundBallGrowthTranslated.lean:37:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.RoundBall.image_closedBall_translate`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9986/10443] Replayed ExtendibilityPaper.Quantum.TameCoreReadout
+warning: ExtendibilityPaper/Quantum/TameCoreReadout.lean:56:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameCoreReadout.original_image_subset_visible`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/TameCoreReadout.lean:140:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameCoreReadout.cut_eq_original_image`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [10022/10443] Replayed ExtendibilityPaper.Quantum.MicroRecipeAudit
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:37:0: Micro recipe audit passed for 177 declarations.
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:226:0: 'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.connectedComponentIn_compl_physicalSphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:227:0: 'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.normal_configuration_transforms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:228:0: 'ExtendibilityPaper.FiniteLocalAxioms.Configuration.Stronger.extendible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:229:0: 'ExtendibilityPaper.Geometry.MicroRecipe.isReferenceExtendible_iff_isExtendible_admitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:230:0: 'ExtendibilityPaper.Geometry.MicroRecipe.GraphLens.pushforwardConfiguration_transforms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:231:0: 'ExtendibilityPaper.Geometry.MicroRecipe.exists_homeomorph_of_retracted_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:232:0: 'ExtendibilityPaper.Geometry.MicroRecipe.StandardNearIdentityRecipe.support_subset_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:233:0: 'ExtendibilityPaper.Geometry.MicroRecipe.StandardPointNearIdentityRecipe.support_subset_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:234:0: 'ExtendibilityPaper.Geometry.MicroRecipe.standardNearIdentityConfigurations_eq_of_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:235:0: 'ExtendibilityPaper.Geometry.MicroRecipe.standardPointNearIdentityConfigurations_eq_of_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:237:0: 'ExtendibilityPaper.Geometry.RoundSphere.offsetCoordinateHomeomorph_slabInverseBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:238:0: 'ExtendibilityPaper.Geometry.RoundSphere.constantPointRecipe_configuration_eq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/MicroRecipeAudit.lean:239:0: 'ExtendibilityPaper.Geometry.RoundSphere.macro_scheduled_physicalGate_has_canonical_configuration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [10043/10443] Replayed ExtendibilityPaper.Geometry.TameGrowthCompact
+warning: ExtendibilityPaper/Geometry/TameGrowthCompact.lean:38:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ExtendibilityPaper/Geometry/TameGrowthCompact.lean:77:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [10045/10443] Built ExtendibilityPaper.Geometry.SmoothLocalHomeomorphInverse (7.0s)
+✔ [10048/10443] Built ExtendibilityPaper.Recovery.ChannelCompactness (7.1s)
+✔ [10049/10443] Built ExtendibilityPaper.Geometry.DiskVerticalCompression (9.7s)
+✔ [10050/10443] Built ExtendibilityPaper.Geometry.WorkingCollarSimilarity (9.8s)
+✔ [10051/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRecipeAttachmentFace (7.6s)
+✔ [10052/10443] Built ExtendibilityPaper.Geometry.SmoothRadialDiffeomorph (9.9s)
+✔ [10095/10443] Built ExtendibilityPaper.Quantum.SmoothedDiskCopyGeometry (7.7s)
+✔ [10098/10443] Built ExtendibilityPaper.Geometry.SmoothHoledBallBoundary (10s)
+✔ [10109/10443] Built ExtendibilityPaper.Geometry.ComponentwiseNormalCollar (7.9s)
+✔ [10110/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleTube (10s)
+✔ [10111/10443] Built ExtendibilityPaper.Geometry.RawCoreRoundedInclusion (10s)
+⚠ [10112/10443] Built ExtendibilityPaper.Quantum.TensorProductExtendible (3.5s)
+warning: ExtendibilityPaper/Quantum/TensorProductExtendible.lean:282:29: This simp argument is unused:
+  Finset.sum_mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.comp_apply, tensorChannel_kronecker, readBE_apply, hre, kroneckerMap_apply,
+    Fintype.sum_prod_type]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [10113/10443] Built ExtendibilityPaper.Quantum.SmoothedDiskCopyWindow (3.3s)
+✔ [10114/10443] Built ExtendibilityPaper.Geometry.SmoothDiskReadoutTameness (3.5s)
+✔ [10116/10443] Built ExtendibilityPaper.Geometry.TameConfinedReadoutCompletion (3.8s)
+✔ [10117/10443] Built ExtendibilityPaper.Geometry.TameOuterEnlargement (4.1s)
+✔ [10119/10443] Built ExtendibilityPaper.Geometry.SmoothHoledBallOuterCollar (4.1s)
+⚠ [10150/10443] Replayed ExtendibilityPaper.Geometry.SmoothRoundHoleReparametrization
+warning: ExtendibilityPaper/Geometry/SmoothRoundHoleReparametrization.lean:43:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.SmoothRoundHoleReparametrization.level_eq_round_level`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10182/10443] Built ExtendibilityPaper.Geometry.SmoothConvexRadialDiffeomorph (4.4s)
+✔ [10202/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatiblePieceOffsets (2.4s)
+✔ [10226/10443] Built ExtendibilityPaper.Geometry.TameOuterEnlargementEmbeddedPath (2.0s)
+✔ [10231/10443] Built ExtendibilityPaper.Geometry.NormalizedReplacementCoreInclusion (2.7s)
+✔ [10239/10443] Built ExtendibilityPaper.Geometry.SmoothDiffeomorphRestoredRelativePath (3.3s)
+✔ [10240/10443] Built ExtendibilityPaper.Degree.HomogeneousExtension (15s)
+⚠ [10243/10443] Replayed ExtendibilityPaper.Degree.BrouwerInstance
+warning: ExtendibilityPaper/Degree/BrouwerInstance.lean:45:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ExtendibilityPaper/Degree/BrouwerInstance.lean:52:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [10247/10443] Built ExtendibilityPaper.Geometry.SmoothDiffeomorphRestoredRelativePathOuter (2.8s)
+✔ [10248/10443] Built ExtendibilityPaper.Geometry.SmoothDiffeomorphRoundTerminalRelativePath (1.9s)
+⚠ [10257/10443] Built ExtendibilityPaper.Geometry.WorkingCollarUniformLocalOuter (23s)
+warning: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalOuter.lean:100:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerGraphDerivative_base`:
+  [IsManifold (𝓡∂ d) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10258/10443] Built ExtendibilityPaper.Geometry.WorkingCollarUniformLocalTransfer (2.9s)
+⚠ [10259/10443] Built ExtendibilityPaper.Geometry.WorkingCollarInwardSeam (3.1s)
+warning: ExtendibilityPaper/Geometry/WorkingCollarInwardSeam.lean:24:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.signedGraphMap_of_nonpos`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarInwardSeam.lean:30:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.signedGraphMap_of_nonneg`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarInwardSeam.lean:49:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Geometry.WorkingCollarInwardSeam.0.ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.inward_side`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10260/10443] Built ExtendibilityPaper.Geometry.WorkingCollarUniformLocal (2.2s)
+✔ [10261/10443] Built ExtendibilityPaper.Geometry.RawFamilyParametricNormalTube (3.8s)
+ℹ [10262/10443] Built ExtendibilityPaper.Geometry.WorkingCollarUniformLocalAudit (2.2s)
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:3:0: 'ExtendibilityPaper.Geometry.lipschitzOnWith_of_two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:4:0: 'ExtendibilityPaper.Geometry.exists_uniform_injOn_of_two_sided_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:5:0: 'ExtendibilityPaper.Geometry.continuousWithinAt_composed_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:6:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.continuousAt_outerGraphDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:7:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerGraphDerivative_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:8:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerSource_eventually_injOn_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:9:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.inwardSource_eventually_injOn_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalAudit.lean:10:0: 'ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.exists_uniform_signedSource_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [10263/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverSupport (2.4s)
+⚠ [10264/10443] Built ExtendibilityPaper.Geometry.WorkingCollarUniformLocalCompletion (2.6s)
+warning: ExtendibilityPaper/Geometry/WorkingCollarUniformLocalCompletion.lean:21:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.TameParameterSpace.Point.completedMap_reference_signedChart`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10265/10443] Built ExtendibilityPaper.Geometry.RawFamilyParametricNormalEmbedding (2.5s)
+✔ [10266/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverCompact (3.1s)
+✔ [10267/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCompletionEmbedding (3.1s)
+✔ [10268/10443] Built ExtendibilityPaper.Geometry.WorkingCollarSmallEmbeddedCompletion (3.2s)
+✔ [10269/10443] Built ExtendibilityPaper.Geometry.RawFamilyParametricNormalCollar (2.5s)
+✔ [10270/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNormalSurjectivity (4.1s)
+✔ [10271/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverSigned (4.2s)
+✔ [10272/10443] Built ExtendibilityPaper.Geometry.RawFamilyParametricInterval (2.2s)
+✔ [10273/10443] Built ExtendibilityPaper.Geometry.WorkingCollarTransportedSignedCover (2.3s)
+✔ [10274/10443] Built ExtendibilityPaper.Quantum.TameNearbySourceEmbedding (3.1s)
+✔ [10275/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverInterior (8.2s)
+✔ [10276/10443] Built ExtendibilityPaper.Geometry.RawFamilyEmbeddedEndpointPath (2.8s)
+✔ [10277/10443] Built ExtendibilityPaper.Geometry.WorkingCollarReverseDeep (2.9s)
+✔ [10278/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleHostFlapTameFamily (3.3s)
+✔ [10279/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleMovingReadouts (3.7s)
+✔ [10280/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverCompletion (2.3s)
+✔ [10281/10443] Built ExtendibilityPaper.Geometry.TameScalingAudit (3.1s)
+✔ [10282/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyDeepReverse (3.6s)
+✔ [10283/10443] Built ExtendibilityPaper.Geometry.WorkingCollarReverseDeepGeneral (3.6s)
+✔ [10284/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleHostAmplificationData (3.6s)
+✔ [10285/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCover (2.8s)
+✔ [10286/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleHostMotionTameFamily (4.2s)
+✔ [10287/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostEndpointWitness (4.5s)
+✔ [10288/10443] Built ExtendibilityPaper.Geometry.SmoothDiskReadoutEnlargementNaturality (4.0s)
+✔ [10289/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostReadoutNearby (2.7s)
+ℹ [10290/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyCoverAudit (2.7s)
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:3:0: 'ExtendibilityPaper.Geometry.exists_uniform_surjOn_ball_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:4:0: 'ExtendibilityPaper.Geometry.uniform_local_surjOn_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:5:0: 'ExtendibilityPaper.Geometry.exists_eventual_local_range_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:6:0: 'ExtendibilityPaper.Geometry.eventually_range_cover_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:7:0: 'ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.signedSource_uniform_surjOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:8:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.completed_uniform_surjOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:9:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_open_completed_lift_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Geometry/WorkingCollarNearbyCoverAudit.lean:10:0: 'ExtendibilityPaper.Geometry.TameParameterSpace.Point.exists_open_completed_lift_embedding_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [10291/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyHeight (2.0s)
+✔ [10292/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyDeepCover (3.1s)
+✔ [10293/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostOuterEmbeddedPath (3.8s)
+✔ [10294/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostReadoutNearbyContainment (2.5s)
+⚠ [10295/10443] Built ExtendibilityPaper.Geometry.WorkingCollarLiftInverse (2.7s)
+warning: ExtendibilityPaper/Geometry/WorkingCollarLiftInverse.lean:141:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.continuous_inverseLift_joint`:
+  [IsManifold (𝓡 d - 1) ∞ N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡 d - 1) ∞ N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10296/10443] Built ExtendibilityPaper.Geometry.WorkingCollarCommonAnchor (2.8s)
+✔ [10297/10443] Built ExtendibilityPaper.Quantum.TameNearbyComparisonGeometry (3.1s)
+✔ [10298/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleMovingSystem (7.2s)
+✔ [10299/10443] Built ExtendibilityPaper.Geometry.SmoothDiskNativeHostPathExistence (3.8s)
+✔ [10300/10443] Built ExtendibilityPaper.Quantum.TameNearbyInverseEmbedding (3.4s)
+✔ [10301/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostReadoutNearbyCollar (3.5s)
+✔ [10302/10443] Built ExtendibilityPaper.Geometry.WorkingCollarCommonAnchorCore (3.6s)
+✔ [10303/10443] Built ExtendibilityPaper.Quantum.TameNearbyRestriction (3.9s)
+⚠ [10304/10443] Built ExtendibilityPaper.Geometry.WorkingCollarAnchoredTransition (4.4s)
+warning: ExtendibilityPaper/Geometry/WorkingCollarAnchoredTransition.lean:127:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.continuous_anchoredTarget`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Geometry/WorkingCollarAnchoredTransition.lean:165:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.Geometry.WorkingCollar.anchoredTransition_physical`:
+  [TopologicalSpace P]
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  P] [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10305/10443] Built ExtendibilityPaper.Quantum.TameNearbyCoreGeometry (3.0s)
+✔ [10306/10443] Built ExtendibilityPaper.Geometry.SmoothDiskMovingSelectedContainment (4.3s)
+✔ [10307/10443] Built ExtendibilityPaper.Geometry.SmoothDiskHostReadoutNearbyClearance (2.7s)
+✔ [10308/10443] Built ExtendibilityPaper.Geometry.WorkingCollarAnchoredChoice (3.7s)
+✔ [10309/10443] Built ExtendibilityPaper.Geometry.SmoothDiskRegularCompatibleMovingSystemWidths (6.2s)
+✔ [10310/10443] Built ExtendibilityPaper.Geometry.WorkingCollarNearbyTransition (3.8s)
+✔ [10311/10443] Built ExtendibilityPaper.Geometry.WorkingCollarSelectedLift (4.0s)
+✔ [10312/10443] Built ExtendibilityPaper.Geometry.WorkingCollarAnchoredCore (4.3s)
+✔ [10313/10443] Built ExtendibilityPaper.Quantum.TameNearbyChannel (4.5s)
+✔ [10314/10443] Built ExtendibilityPaper.Geometry.AnnulusSeamAudit (2.8s)
+✔ [10315/10443] Built ExtendibilityPaper.Quantum.TameNearbyComparisonPair (5.1s)
+⚠ [10316/10443] Built ExtendibilityPaper.Quantum.TameAnchoredSourceEmbedding (5.2s)
+warning: ExtendibilityPaper/Quantum/TameAnchoredSourceEmbedding.lean:104:8: automatically included section variable(s) unused in theorem `_private.ExtendibilityPaper.Quantum.TameAnchoredSourceEmbedding.0.ExtendibilityPaper.TameAnchoredSourceEmbedding.witness_subset_cut`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10317/10443] Built ExtendibilityPaper.Geometry.WorkingCollarAnchoredOriginalCore (2.1s)
+✔ [10318/10443] Built ExtendibilityPaper.Quantum.TameNearbyPairDeepReverse (2.4s)
+✔ [10319/10443] Built ExtendibilityPaper.Quantum.TameNearbyBidirectional (3.5s)
+✔ [10320/10443] Built ExtendibilityPaper.Quantum.TameMacroExtensionRetained (2.8s)
+✔ [10321/10443] Built ExtendibilityPaper.Quantum.TameAnchoredChannel (3.4s)
+✔ [10322/10443] Built ExtendibilityPaper.Quantum.TameNearbyProtectedChannel (3.5s)
+✔ [10323/10443] Built ExtendibilityPaper.Quantum.TameAnchoredProtectedGeometry (3.3s)
+✔ [10324/10443] Built ExtendibilityPaper.Quantum.TameAnchoredOverlapGeometry (3.3s)
+✔ [10325/10443] Built ExtendibilityPaper.Quantum.TameQuantumChart (3.7s)
+✔ [10326/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredGeometry (4.8s)
+✔ [10327/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredCoreGeometry (2.0s)
+✔ [10328/10443] Built ExtendibilityPaper.Quantum.TameAnchoredProtectedReadout (2.8s)
+✔ [10329/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredChannel (3.0s)
+✔ [10330/10443] Built ExtendibilityPaper.Quantum.TameNearbyInverse (12s)
+✔ [10331/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchorExistence (2.8s)
+✔ [10332/10443] Built ExtendibilityPaper.Quantum.TameRelativeAnchorStationary (2.8s)
+✔ [10333/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredCoreReadout (5.1s)
+⚠ [10334/10443] Built ExtendibilityPaper.Quantum.TameAnchoredCoreReadout (4.4s)
+warning: ExtendibilityPaper/Quantum/TameAnchoredCoreReadout.lean:38:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameAnchoredCoreReadout.sourceCore_sandwich`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/TameAnchoredCoreReadout.lean:104:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameAnchoredCoreReadout.originalSubsetReadout_restrict`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10335/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredOverlapGeometry (2.0s)
+✔ [10336/10443] Built ExtendibilityPaper.Quantum.TameNearbyChoice (4.6s)
+✔ [10337/10443] Built ExtendibilityPaper.Quantum.TameSelectedQuantumChart (3.4s)
+✔ [10338/10443] Built ExtendibilityPaper.Quantum.TameNearbyInverseReverse (5.6s)
+✔ [10339/10443] Built ExtendibilityPaper.Quantum.TameAnchoredChoice (2.8s)
+⚠ [10340/10443] Built ExtendibilityPaper.Quantum.TameRelativePointBridge (2.7s)
+warning: ExtendibilityPaper/Quantum/TameRelativePointBridge.lean:61:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameRelativePointBridge.continuous_global`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/TameRelativePointBridge.lean:64:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameRelativePointBridge.global_val`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/Quantum/TameRelativePointBridge.lean:66:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.TameRelativePointBridge.buffered_val`:
+  [IsManifold (𝓡∂ d) ∞ M]
+  [IsManifold (𝓡 d - 1) ∞ N]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold (𝓡∂ d) ∞ M] [IsManifold (𝓡 d - 1) ∞ N] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10341/10443] Built ExtendibilityPaper.Quantum.TameNearbyIsomorphism (3.1s)
+✔ [10342/10443] Built ExtendibilityPaper.Quantum.TameQuantumChartOverlap (2.6s)
+✔ [10343/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredCorePreservation (7.1s)
+✔ [10344/10443] Built ExtendibilityPaper.Quantum.TameAnchoredCorePreservation (7.0s)
+✔ [10345/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredCoherence (4.3s)
+✔ [10346/10443] Built ExtendibilityPaper.Quantum.TameAnchoredCoherence (3.9s)
+✔ [10347/10443] Built ExtendibilityPaper.Quantum.TameSelectedNearbyChoice (4.7s)
+✔ [10348/10443] Built ExtendibilityPaper.Quantum.TameSelectedEmbeddedReference (5.6s)
+✔ [10349/10443] Built ExtendibilityPaper.Quantum.TameSelectedReadoutReferencePropagation (5.0s)
+✔ [10350/10443] Built ExtendibilityPaper.Quantum.TameTransportAtlas (2.7s)
+✔ [10351/10443] Built ExtendibilityPaper.Quantum.TameSelectedAnchoredChoice (2.4s)
+✔ [10352/10443] Built ExtendibilityPaper.MainTransport (2.7s)
+✔ [10353/10443] Built ExtendibilityPaper.Quantum.TameSelectedQuantumChartOverlap (2.8s)
+✔ [10354/10443] Built ExtendibilityPaper.Quantum.TameSelectedReadoutLiftAlignment (2.9s)
+✔ [10355/10443] Built ExtendibilityPaper.Quantum.TameTransportAtlasAncilla (3.3s)
+✔ [10356/10443] Built ExtendibilityPaper.AmplifiedTransport (2.0s)
+✔ [10357/10443] Built ExtendibilityPaper.Quantum.TameProtectedAtlas (2.7s)
+✔ [10358/10443] Built ExtendibilityPaper.SmoothTransport (3.3s)
+✔ [10359/10443] Built ExtendibilityPaper.Quantum.TameSelectedTransportAtlas (3.4s)
+✔ [10360/10443] Built ExtendibilityPaper.MainTransportAncilla (2.0s)
+✔ [10361/10443] Built ExtendibilityPaper.MainProtectedTransport (2.9s)
+✔ [10362/10443] Built ExtendibilityPaper.Quantum.TameSelectedTransportAtlasAncilla (3.4s)
+✔ [10363/10443] Built ExtendibilityPaper.Quantum.TameSelectedTransportReadoutReference (4.1s)
+✔ [10364/10443] Built ExtendibilityPaper.MainProtectedTransportGlobal (2.6s)
+✔ [10365/10443] Built ExtendibilityPaper.Quantum.TameRelativeAtlas (2.8s)
+✔ [10366/10443] Built ExtendibilityPaper.Quantum.TameSelectedTransport (2.9s)
+ℹ [10367/10443] Built ExtendibilityPaper.Quantum.TameSelectedAudit (2.5s)
+info: ExtendibilityPaper/Quantum/TameSelectedAudit.lean:55:0: Selected pipeline audit passed: 229 declarations.
+info: ExtendibilityPaper/Quantum/TameSelectedAudit.lean:295:0: 'ExtendibilityPaper.TameSelectedMacroWitness.exists_original_witness_channel_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/TameSelectedAudit.lean:296:0: 'ExtendibilityPaper.TameSelectedCollarReconstruction.deepReadout_injOn_stateSetWithAncilla_any_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/TameSelectedAudit.lean:297:0: 'ExtendibilityPaper.TameSelectedMacroExtension.exists_extension_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/TameSelectedAudit.lean:298:0: 'ExtendibilityPaper.TameSelectedAnchoredChannel.Anchor.channelIsoWithAncilla' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [10368/10443] Built ExtendibilityPaper.Quantum.TameSelectedEmbeddedReferencePath (3.2s)
+✔ [10369/10443] Built ExtendibilityPaper.MainRelativeTransport (3.5s)
+ℹ [10370/10443] Built ExtendibilityPaper.Quantum.ImmersedBranchAudit (2.3s)
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:86:0: Immersed branch audit passed for 395 declarations.
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:492:0: 'ExtendibilityPaper.ImmersedConstraints.ConfigurationFamily.reference_recoverable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:493:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.realizes_ancilla' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:494:0: 'ExtendibilityPaper.ImmersedConstraints.GeometricConfigurationFamily.channel_realizes_ancilla' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:495:0: 'ExtendibilityPaper.ImmersedConstraints.GeometricConfigurationFamily.SourceLayerCircuit.exists_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:496:0: 'ExtendibilityPaper.ImmersedConstraints.SourceEmbedding.isConsistentOn_toTarget_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:497:0: 'ExtendibilityPaper.ImmersedConstraints.SourceEmbedding.exists_uniform_informationConvexWithAncilla_channelIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:498:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.causal_factorization_ancilla_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:499:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.causalBase_near_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:500:0: 'ExtendibilityPaper.ImmersedConstraints.exists_channel_of_admittedCircuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:501:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.reference_output_eq_singleton_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:502:0: 'ExtendibilityPaper.ImmersedConstraints.BallSection.reference_isConsistentOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:503:0: 'ExtendibilityPaper.ImmersedConstraints.BallSection.reference_restrict_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:504:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.exists_consistent_output_of_cones' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:506:0: 'ExtendibilityPaper.ImmersedConstraints.GeometricConfigurationFamily.SourceLayerCircuit.seed_output_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:507:0: 'ExtendibilityPaper.ImmersedConstraints.GeometricConfigurationFamily.SourceLayerCircuit.seed_output_eq_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:508:0: 'ExtendibilityPaper.RoundBallSource.exists_channel_of_physicalCircuit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:509:0: 'ExtendibilityPaper.RoundBallUniqueness.stateSet_subsingleton_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:510:0: 'ExtendibilityPaper.RoundBallUniqueness.stateSet_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:511:0: 'ExtendibilityPaper.ImmersedConstraints.BallSection.isEmbedding_roundBallEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:512:0: 'ExtendibilityPaper.RoundBallConsistency.finite_host_visible_eq_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:513:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.exists_uniform_witness_channel_of_roundCovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:514:0: 'ExtendibilityPaper.ImmersedBranchCircuit.LayerCircuit.RoundCausalCover.ofBranchGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:516:0: 'ExtendibilityPaper.ImmersedConstraints.GeometricConfigurationFamily.SourceLayerCircuit.roundCausalCover_of_sourceBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:517:0: 'ExtendibilityPaper.TameMacroCircuit.GeometricData.compile_finite_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:518:0: 'ExtendibilityPaper.Geometry.WorkingCollar.transferCircuit_cone_inter_cut_subset_source_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:519:0: 'ExtendibilityPaper.TameMacroRoundGeometry.exists_round_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:521:0: 'ExtendibilityPaper.TameMacroCircuit.exists_source_of_mem_transfer_cone_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:522:0: 'ExtendibilityPaper.TameMacroCircuit.GeometricData.compile_preserves_core_operator_ancilla' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:524:0: 'ExtendibilityPaper.TameMacroWitness.exists_original_witness_channel_with_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:525:0: 'ExtendibilityPaper.TameMacroWitnessReadout.exists_uniform_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:527:0: 'ExtendibilityPaper.TameMacroWitness.exists_original_witness_channel_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:528:0: 'ExtendibilityPaper.BallData.restrictRadius_extendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:529:0: 'ExtendibilityPaper.ImmersedConstraints.isConsistentOn_restrictRadius_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:530:0: 'ExtendibilityPaper.RoundBallWitnessTransfer.witnessSet_nonempty_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:531:0: 'ExtendibilityPaper.RoundBallPhysical.inner_restriction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:532:0: 'ExtendibilityPaper.RoundBallExistence.witnessSet_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:533:0: 'ExtendibilityPaper.RoundBallGlobal.exists_unique_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:534:0: 'ExtendibilityPaper.global_state_from_extendible_data_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:536:0: 'ExtendibilityPaper.TameProtectedTransport.bufferedProtectedTransport_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:538:0: 'ExtendibilityPaper.TameProtectedTransport.hasQuantumHomotopyTransport_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:540:0: 'ExtendibilityPaper.TameProtectedTransport.protectedTransport_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExtendibilityPaper/Quantum/ImmersedBranchAudit.lean:542:0: 'ExtendibilityPaper.TameProtectedTransport.hasQuantumHomotopyTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [10371/10443] Built ExtendibilityPaper.Quantum.TameSelectedTransportReadoutPath (5.2s)
+✔ [10372/10443] Built ExtendibilityPaper.MainRelativeFiniteSource (3.6s)
+✔ [10373/10443] Built ExtendibilityPaper.MainRelativeTransportGlobal (3.7s)
+✔ [10374/10443] Built ExtendibilityPaper.Quantum.TameSelectedEmbeddedSeed (4.1s)
+✔ [10375/10443] Built ExtendibilityPaper.Quantum.FiniteAnnulusStateExistence (4.2s)
+✔ [10376/10443] Built ExtendibilityPaper.Quantum.FiniteAnnulusReferenceWindow (4.4s)
+✔ [10377/10443] Built ExtendibilityPaper.MainRelativeFamilyGuard (2.0s)
+✔ [10378/10443] Built ExtendibilityPaper.SmoothRelativeTransport (3.4s)
+✔ [10379/10443] Built ExtendibilityPaper.MainRelativeFamilyGuardScale (3.0s)
+✔ [10380/10443] Built ExtendibilityPaper.MainCompatibleHoleRelativeGuard (2.0s)
+✔ [10381/10443] Built ExtendibilityPaper.MainThinHoleRelativeGuard (3.1s)
+✔ [10382/10443] Built ExtendibilityPaper.Quantum.RoundGoodTripleGuard (3.6s)
+✔ [10383/10443] Built ExtendibilityPaper.MainManuscriptFrontend (5.4s)
+✔ [10384/10443] Built ExtendibilityPaper.Quantum.FixedAnnulusRelativeUniqueness (6.5s)
+✔ [10385/10443] Built ExtendibilityPaper.Quantum.FixedAnnulusBufferedUniqueness (3.4s)
+✔ [10386/10443] Built ExtendibilityPaper.Quantum.PhysicalFixedCollarUniqueness (2.9s)
+✔ [10387/10443] Built ExtendibilityPaper.Quantum.SelectedSubsourceAgreement (3.0s)
+✔ [10388/10443] Built ExtendibilityPaper.Quantum.FiniteAnnulusWindowAgreement (3.7s)
+✔ [10389/10443] Built ExtendibilityPaper.Quantum.FiniteAnnulusAgreement (3.7s)
+✔ [10390/10443] Built ExtendibilityPaper.Quantum.RoundAnnulusRecovery (6.8s)
+✔ [10391/10443] Built ExtendibilityPaper.Quantum.SelectedSubsourceRecoveryAgreement (4.0s)
+✔ [10392/10443] Built ExtendibilityPaper.Quantum.CommonOriginalFixedCollar (4.6s)
+✔ [10393/10443] Built ExtendibilityPaper.MainRoundWideAnnulusRecovery (4.0s)
+✔ [10394/10443] Built ExtendibilityPaper.Quantum.SourceReadoutRecoveryAgreement (4.0s)
+✔ [10395/10443] Built ExtendibilityPaper.Quantum.FiniteAnnulusSubsourceReference (4.6s)
+✔ [10396/10443] Built ExtendibilityPaper.Quantum.RoundFiniteAnnulusReference (5.2s)
+✔ [10397/10443] Built ExtendibilityPaper.MainRoundPathRecovery (6.3s)
+✔ [10398/10443] Built ExtendibilityPaper.Quantum.SourceGoodTripleReadout (3.6s)
+✔ [10399/10443] Built ExtendibilityPaper.MainRoundTerminalPathRecovery (3.6s)
+✔ [10400/10443] Built ExtendibilityPaper.Quantum.RoundGoodTripleGeometry (4.0s)
+✔ [10401/10443] Built ExtendibilityPaper.Quantum.SmoothDiskGoodTripleReadoutGeometry (3.7s)
+✔ [10402/10443] Built ExtendibilityPaper.Quantum.SourceGoodTripleCopyGeometry (4.5s)
+✔ [10403/10443] Built ExtendibilityPaper.MainReadoutRoundTerminalGuard (2.9s)
+✔ [10404/10443] Built ExtendibilityPaper.MainReadoutAllOuterRecovery (2.0s)
+✔ [10405/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleGeometry (3.5s)
+✔ [10406/10443] Built ExtendibilityPaper.Quantum.RoundAnnulusSubsourceReference (8.5s)
+✔ [10407/10443] Built ExtendibilityPaper.MainReadoutRoundTerminalRecovery (2.3s)
+✔ [10408/10443] Built ExtendibilityPaper.Quantum.A0FixedAnnulus (10s)
+✔ [10409/10443] Built ExtendibilityPaper.Quantum.SourceGoodTripleRecovery (9.6s)
+✔ [10410/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleDomain (3.0s)
+✔ [10411/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleOfEmbeddings (5.8s)
+✔ [10412/10443] Built ExtendibilityPaper.Quantum.RoundGoodTripleRecovery (6.5s)
+✔ [10413/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleRecovery (6.6s)
+✔ [10414/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleGlobalRecovery (4.3s)
+✔ [10415/10443] Built ExtendibilityPaper.Quantum.RoundGoodTripleGlobalRecovery (4.4s)
+✔ [10416/10443] Built ExtendibilityPaper.Quantum.SourceGoodTripleEmbeddedRecovery (8.5s)
+✔ [10417/10443] Built ExtendibilityPaper.Quantum.SourceGoodTripleAnnulusRecovery (8.7s)
+✔ [10418/10443] Built ExtendibilityPaper.Quantum.RoundSourceGoodTripleFiniteRecovery (5.7s)
+✔ [10419/10443] Built ExtendibilityPaper.Quantum.RoundGoodTripleFiniteRecovery (5.9s)
+⚠ [10420/10443] Built ExtendibilityPaper.MainLargeScaleA0 (10s)
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:221:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.castSplit_symm_apply`:
+  hFin
+  hDec
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hFin hDec in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:241:42: This simp argument is unused:
+  unionSplit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu, ht, castSplit_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:283:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.regroupUW_symm_apply`:
+  hFin
+  hDec
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hFin hDec [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:287:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.windowSplit_symm_apply`:
+  hFin
+  hDec
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hFin hDec [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:293:8: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.theta_refl_symm_apply`:
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:323:40: This simp argument is unused:
+  discardLeft_val'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOf, purif, marginalBC, relabel_val, submatrix_apply, Equiv.symm_symm, theta_refl_symm_apply,
+    swapAC_symm_apply, windowSplit_symm_apply, regroupUW_symm_apply, QChannel.mapState, discardLeft_toLM',
+    traceRight_toLM', partialTraceRight_apply, partialTraceLeft_apply, QChannel.traceLeft_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:324:4: This simp argument is unused:
+  Equiv.symm_symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOf, purif, marginalBC, discardLeft_val', relabel_val, submatrix_apply, theta_refl_symm_apply,
+    swapAC_symm_apply, windowSplit_symm_apply, regroupUW_symm_apply, QChannel.mapState, discardLeft_toLM',
+    traceRight_toLM', partialTraceRight_apply, partialTraceLeft_apply, QChannel.traceLeft_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:324:21: This simp argument is unused:
+  theta_refl_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOf, purif, marginalBC, discardLeft_val', relabel_val, submatrix_apply, Equiv.symm_symm,
+    swapAC_symm_apply, windowSplit_symm_apply, regroupUW_symm_apply, QChannel.mapState, discardLeft_toLM',
+    traceRight_toLM', partialTraceRight_apply, partialTraceLeft_apply, QChannel.traceLeft_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:324:63: This simp argument is unused:
+  windowSplit_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOf, purif, marginalBC, discardLeft_val', relabel_val, submatrix_apply, Equiv.symm_symm,
+    theta_refl_symm_apply, swapAC_symm_apply, regroupUW_symm_apply, QChannel.mapState, discardLeft_toLM',
+    traceRight_toLM', partialTraceRight_apply, partialTraceLeft_apply, QChannel.traceLeft_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:325:4: This simp argument is unused:
+  regroupUW_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOf, purif, marginalBC, discardLeft_val', relabel_val, submatrix_apply, Equiv.symm_symm,
+    theta_refl_symm_apply, swapAC_symm_apply, windowSplit_symm_apply, QChannel.mapState, discardLeft_toLM',
+    traceRight_toLM', partialTraceRight_apply, partialTraceLeft_apply, QChannel.traceLeft_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1029:38: `Set.diff_union_of_subset` has been deprecated: Use `Set.sdiff_union_of_subset` instead
+
+Hint: Replace the deprecated name:
+  Set.s̲diff_union_of_subset
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1051:43: Variable name `hVX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1093:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.diff_split`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1094:42: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1109:0: automatically included section variable(s) unused in theorem `ExtendibilityPaper.A0LargeScale.disjoint_ball_shell`:
+  [NeZero d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExtendibilityPaper/MainLargeScaleA0.lean:1109:59: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [10421/10443] Built ExtendibilityPaper.Quantum.SmoothDiskGoodTripleRecovery (8.6s)
+✔ [10422/10443] Built ExtendibilityPaper.Quantum.AnnulusRecoveryAudit (2.2s)
+✔ [10423/10443] Built ExtendibilityPaper.MainLargeSmoothFiniteRecovery (8.0s)
+✔ [10424/10443] Built ExtendibilityPaper.MainLargeSmoothFiniteCatalog (5.2s)
+✔ [10425/10443] Built ExtendibilityPaper.MainLargeSmoothFiniteReadout (5.2s)
+✔ [10426/10443] Built ExtendibilityPaper.MainLargeSmoothExtendibility (8.3s)
+✔ [10427/10443] Built ExtendibilityPaper.MainLargeSmoothFiniteCatalogReadout (4.8s)
+✔ [10428/10443] Built ExtendibilityPaper.MainLargerMicroRecovery (5.6s)
+✔ [10429/10443] Built ExtendibilityPaper.FoundationsAudit (3.1s)
+✔ [10430/10443] Built ExtendibilityPaper.MainHalfLipschitzRecovery (11s)
+✔ [10431/10443] Built ExtendibilityPaper.MainHalfLipschitzLargeSmoothRecovery (14s)
+✔ [10432/10443] Built ExtendibilityPaper.MainManuscriptLargeScale (23s)
+✔ [10433/10443] Built ExtendibilityPaper.ManuscriptNonVacuity (3.8s)
+✔ [10434/10443] Built ExtendibilityPaper.MainBrouwerDefinitions (3.8s)
+✔ [10435/10443] Built ExtendibilityPaper.Quantum.CircuitInvarianceGlobal (5.5s)
+✔ [10436/10443] Built ExtendibilityPaper.ManuscriptFrontendAudit (4.4s)
+✔ [10437/10443] Built ExtendibilityPaper.ClassificationAudit (3.7s)
+✔ [10438/10443] Built ExtendibilityPaper.MainBrouwerTransport (5.7s)
+✔ [10439/10443] Built ExtendibilityPaper.MainBrouwerLargerMicroRecovery (7.6s)
+✔ [10440/10443] Built ExtendibilityPaper.MainBrouwerLargeSmoothRecovery (18s)
+✔ [10441/10443] Built ExtendibilityPaper.BrouwerFrontendAudit (2.9s)
+✔ [10442/10443] Built ExtendibilityPaper (2.9s)
+Build completed successfully (10443 jobs).

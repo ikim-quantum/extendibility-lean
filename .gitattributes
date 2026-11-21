@@ -1,0 +1,3 @@
+*.pdf binary
+# Preserve the upstream snapshot's original whitespace.
+vendor/** -whitespace

@@ -1,0 +1,11 @@
+name = "extendibility"
+version = "0.1.0"
+defaultTargets = ["Extendibility"]
+
+[[require]]
+name = "quantumInfo"
+git = "https://github.com/Timeroot/Lean-QuantumInfo.git"
+rev = "56e83a9288a3c616285038748e273b3c0e1a36bf"
+
+[[lean_lib]]
+name = "Extendibility"

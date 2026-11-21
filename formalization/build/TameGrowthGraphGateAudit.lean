@@ -1,0 +1,6 @@
+import ExtendibilityPaper.Geometry.TameGrowthGraphGate
+#print axioms ExtendibilityPaper.Geometry.Gate.replacement_transforms
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.graphGate_transforms_buffered_subgraphs
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.graphGate_transforms
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.graphGate_support_subset_patch_thickening
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.graphGate_support_subset_closedBall

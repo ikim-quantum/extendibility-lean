@@ -1,0 +1,5 @@
+import ExtendibilityPaper.Geometry.TameGrowthLocalSchedule
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.normalized_surfaces_abs_le
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.normalized_surfaces_lipschitzOnWith
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.normalized_surfaces_bounds_of_budgets
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.normalized_surfaces_slab_bounds_of_budgets

@@ -1,0 +1,9 @@
+'ExtendibilityPaper.Geometry.norm_le_mul_norm_derivative_of_inverse_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_smooth_localInverse_of_inverse_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.isLocalHomeomorphOn_of_contDiffOn_of_inverse_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

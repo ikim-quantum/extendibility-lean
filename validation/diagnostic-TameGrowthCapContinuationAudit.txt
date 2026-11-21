@@ -1,0 +1,15 @@
+'ExtendibilityPaper.Geometry.ImmersedRegion.boundaryMap_isLocallyInjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.existsUnique_boundaryEndpoint_in_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.exists_capEndpoint_localHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.exists_quarterCap_endpoint_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.branch_eventually_eq_projected_localInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

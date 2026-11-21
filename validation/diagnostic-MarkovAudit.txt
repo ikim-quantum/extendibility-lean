@@ -1,0 +1,2 @@
+'ExtendibilityPaper.MarkovGluing.merging_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.MarkovGluing.merging' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+LipschitzWith.comp_lipschitzOnWith.{u, v, w} {α : Type u} {β : Type v} {γ : Type w} [PseudoEMetricSpace α]
+  [PseudoEMetricSpace β] [PseudoEMetricSpace γ] {Kf Kg : NNReal} {f : β → γ} {g : α → β} {s : Set α}
+  (hf : LipschitzWith Kf f) (hg : LipschitzOnWith Kg g s) : LipschitzOnWith (Kf * Kg) (f ∘ g) s
+LipschitzOnWith.weaken.{u, v} {α : Type u} {β : Type v} [PseudoEMetricSpace α] [PseudoEMetricSpace β] {K : NNReal}
+  {s : Set α} {f : α → β} (hf : LipschitzOnWith K f s) {K' : NNReal} (h : K ≤ K') : LipschitzOnWith K' f s
+LipschitzOnWith.mono.{u, v} {α : Type u} {β : Type v} [PseudoEMetricSpace α] [PseudoEMetricSpace β] {K : NNReal}
+  {s t : Set α} {f : α → β} (hf : LipschitzOnWith K f t) (h : s ⊆ t) : LipschitzOnWith K f s
+dist_sub_right.{u} {M : Type u} [SubNegMonoid M] [PseudoMetricSpace M] [IsIsometricVAdd Mᵃᵒᵖ M] (a b c : M) :
+  dist (a - c) (b - c) = dist a b
+dist_add_right.{u} {M : Type u} [Add M] [PseudoMetricSpace M] [IsIsometricVAdd Mᵃᵒᵖ M] (a b c : M) :
+  dist (a + c) (b + c) = dist a b

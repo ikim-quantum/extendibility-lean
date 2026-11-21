@@ -1,0 +1,15 @@
+'ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_contMDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_hasMFDerivWithinAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_derivative_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.affineProjectedLift_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.affineProjectedLift_derivative_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

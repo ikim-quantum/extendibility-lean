@@ -1,0 +1,65 @@
+READABILITY PASS - 16 NOVEMBER 2026
+
+Requested scope: public statements and supporting interfaces named in the
+result summary, plus the circuit, tensor-product, and round-region exports.
+
+The changes standardize mathematical spacing and line breaks and add concise
+explanations of assumptions, quantifier order, physical readouts, constants,
+and exact theorem scope. All 17 edited files were compared to the pre-cleanup
+source after stripping nested Lean comments and whitespace. Every remaining
+code character was identical. No theorem name, type, definition, or proof
+was changed by this pass.
+
+Files (relative to the original workspace, equivalently under lean/):
+formalization/ExtendibilityPaper/MainBrouwerDefinitions.lean
+formalization/ExtendibilityPaper/MainBrouwerLargeSmoothRecovery.lean
+formalization/ExtendibilityPaper/MainBrouwerLargerMicroRecovery.lean
+formalization/ExtendibilityPaper/MainBrouwerTransport.lean
+formalization/ExtendibilityPaper/MainLargeSmoothScales.lean
+formalization/ExtendibilityPaper/Quantum/CircuitInvarianceFinite.lean
+formalization/ExtendibilityPaper/Quantum/CircuitInvarianceGlobal.lean
+formalization/ExtendibilityPaper/Quantum/ConditionalInformation.lean
+formalization/ExtendibilityPaper/Quantum/FiniteConfigurationExteriorLaw.lean
+formalization/ExtendibilityPaper/Quantum/LocalExtendibility.lean
+formalization/ExtendibilityPaper/Quantum/LocalRecovery.lean
+formalization/ExtendibilityPaper/Quantum/MarkovGluingTypes.lean
+formalization/ExtendibilityPaper/Quantum/PatchReplacement.lean
+formalization/ExtendibilityPaper/Quantum/RoundAnnulusRecovery.lean
+formalization/ExtendibilityPaper/Quantum/RoundBallExistence.lean
+formalization/ExtendibilityPaper/Quantum/TensorProductExtendible.lean
+formalization/ExtendibilityPaper/Transport/Assignment.lean
+
+Additional whitespace hygiene: trailing whitespace and surplus final blank
+lines were removed in the following 29 authored files. This only removed
+whitespace; no non-whitespace source character changed. Upstream QICLean
+sources were left byte-for-byte intact.
+
+formalization/ExtendibilityPaper/Recovery/ChannelCompactness.lean
+formalization/ExtendibilityPaper/Degree/HomogeneousExtension.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiffeomorphRoundTerminalRelativePath.lean
+formalization/ExtendibilityPaper/Geometry/SmoothHoledBallOuterCollar.lean
+formalization/ExtendibilityPaper/Geometry/TameGrowthColoring.lean
+formalization/ExtendibilityPaper/Geometry/TameConfinedReadoutCompletion.lean
+formalization/ExtendibilityPaper/Geometry/TameOuterEnlargementEmbeddedPath.lean
+formalization/ExtendibilityPaper/Geometry/SmoothHoledBallBoundary.lean
+formalization/ExtendibilityPaper/Geometry/ComponentwiseNormalCollar.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiskRegularCompatiblePieceOffsets.lean
+formalization/ExtendibilityPaper/Geometry/RawCoreRoundedInclusion.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiskReadoutTameness.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiskRegularCompatibleTube.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiskRecipeAttachmentFace.lean
+formalization/ExtendibilityPaper/Geometry/SmoothConvexRadialDiffeomorph.lean
+formalization/ExtendibilityPaper/Geometry/NormalizedReplacementCoreInclusion.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiffeomorphRestoredRelativePathOuter.lean
+formalization/ExtendibilityPaper/Geometry/SmoothRadialDiffeomorph.lean
+formalization/ExtendibilityPaper/Geometry/SmoothLocalHomeomorphInverse.lean
+formalization/ExtendibilityPaper/Geometry/WorkingCollarUniformLocalOuter.lean
+formalization/ExtendibilityPaper/Geometry/DiskVerticalCompression.lean
+formalization/ExtendibilityPaper/Geometry/SmoothDiffeomorphRestoredRelativePath.lean
+formalization/ExtendibilityPaper/Geometry/WorkingCollarSimilarity.lean
+formalization/ExtendibilityPaper/Geometry/TameOuterEnlargement.lean
+formalization/ExtendibilityPaper/Quantum/RoundAnnulusRecovery.lean
+formalization/ExtendibilityPaper/Quantum/SmoothedDiskCopyGeometry.lean
+formalization/ExtendibilityPaper/Quantum/TensorProductExtendible.lean
+formalization/ExtendibilityPaper/Quantum/TameRelativePointBridge.lean
+formalization/ExtendibilityPaper/Quantum/SmoothedDiskCopyWindow.lean

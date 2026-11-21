@@ -1,0 +1,3 @@
+import ExtendibilityPaper.Geometry.TameGrowthImageBall
+#print axioms ExtendibilityPaper.Geometry.subset_image_of_preconnected_of_compact_of_localHomeomorph
+#print axioms ExtendibilityPaper.Geometry.ball_subset_image_ball_of_inverse_bound

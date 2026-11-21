@@ -1,0 +1,4 @@
+import ExtendibilityPaper.Geometry.TameGrowthGrowthCoverage
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.exists_positive_weight_of_height_step
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.source_growth_new_points_covered
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.source_growth_difference_subset_ownColor_supports

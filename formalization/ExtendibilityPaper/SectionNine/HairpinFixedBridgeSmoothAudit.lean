@@ -1,0 +1,14 @@
+import ExtendibilityPaper.SectionNine.HairpinFixedBridgeSmoothFinal
+open ExtendibilityPaper.SectionNine.HairpinJoin
+#print axioms BridgeShape.exists_standardAttachment
+#print axioms BridgeShape.exists_physical_immersion
+#print axioms BridgeShape.exists_round_realization
+#print axioms roundChart_spec
+#print axioms exists_immersedRegion_of_local
+#print axioms BridgeShape.exists_smooth_bridge
+#print axioms holeFunction_fderiv_lipschitz
+#print axioms roundChart_isTame
+#print axioms isTame_of_round_boundary
+#print axioms BridgeShape.exists_tame_smooth_bridge
+#print axioms BridgeShape.exists_tame_bridge_point
+#print axioms exists_fixed_smooth_bridge_shape

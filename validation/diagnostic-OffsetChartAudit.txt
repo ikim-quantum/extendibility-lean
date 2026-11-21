@@ -1,0 +1,9 @@
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.offsetMap_isLocalHomeomorphOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.physical_ball_subset_offsetMap_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.CurvatureBound.exists_uniform_offset_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

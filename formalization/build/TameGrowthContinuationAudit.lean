@@ -1,0 +1,5 @@
+import ExtendibilityPaper.Geometry.TameGrowthContinuation
+#print axioms ExtendibilityPaper.Geometry.exists_endpoint_of_compact_locallyInjective_Ioo
+#print axioms ExtendibilityPaper.Geometry.exists_endpoint_of_compact_locallyInjective
+#print axioms ExtendibilityPaper.Geometry.existsUnique_endpoint_of_compact_locallyInjective_Ioo
+#print axioms ExtendibilityPaper.Geometry.exists_continuous_endpoint_extension

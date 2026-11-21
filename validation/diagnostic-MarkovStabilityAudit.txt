@@ -1,0 +1,6 @@
+'ExtendibilityPaper.isSSAEquality_rightEndpointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.isSSAEquality_leftEndpointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.isMarkov_rightEndpointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.isMarkov_leftEndpointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.isMarkov_iff_isSSAEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendibilityPaper.isMarkov_reverseTripartiteTypes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+import ExtendibilityPaper.Geometry.TameGrowthBudgets
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.schedule_budgets
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.scheduleMicro_sourceNetScale_eq
+#print axioms ExtendibilityPaper.Geometry.TameGrowth.explicit_uniform_schedule_budgets

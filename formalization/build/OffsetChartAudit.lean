@@ -1,0 +1,4 @@
+import ExtendibilityPaper.Geometry.TameGrowthOffsetChart
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.offsetMap_isLocalHomeomorphOn
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.physical_ball_subset_offsetMap_image
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.CurvatureBound.exists_uniform_offset_chart

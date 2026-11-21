@@ -1,0 +1,10 @@
+name = "extendibilityPaper"
+version = "0.1.0"
+defaultTargets = ["ExtendibilityPaper"]
+
+[[require]]
+name = "QICLean"
+path = "../vendor/QICLean"
+
+[[lean_lib]]
+name = "ExtendibilityPaper"

@@ -1,0 +1,7 @@
+'Sᵥₙ_strong_subadditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.conditionalMutualInformation_eq_qcmi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.conditionalMutualInformation_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.qcmi_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Extendibility.conditionalMutualInformation_nonneg : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} [inst : Fintype A]
+  [inst_1 : Fintype B] [inst_2 : Fintype C] [inst_3 : DecidableEq A] [inst_4 : DecidableEq B] [inst_5 : DecidableEq C]
+  (ρ : MState (A × B × C)), 0 ≤ Extendibility.conditionalMutualInformation ρ

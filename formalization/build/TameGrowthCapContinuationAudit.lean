@@ -1,0 +1,6 @@
+import ExtendibilityPaper.Geometry.TameGrowthCapContinuation
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.boundaryMap_isLocallyInjective
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.existsUnique_boundaryEndpoint_in_cap
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.exists_capEndpoint_localHomeomorph
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.exists_quarterCap_endpoint_extension
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.branch_eventually_eq_projected_localInverse

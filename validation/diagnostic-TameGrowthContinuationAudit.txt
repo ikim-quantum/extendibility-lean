@@ -1,0 +1,12 @@
+'ExtendibilityPaper.Geometry.exists_endpoint_of_compact_locallyInjective_Ioo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_endpoint_of_compact_locallyInjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.existsUnique_endpoint_of_compact_locallyInjective_Ioo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.exists_continuous_endpoint_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+import ExtendibilityPaper.Geometry.TameGrowthInverseDerivative
+#print axioms ExtendibilityPaper.Geometry.norm_le_mul_norm_derivative_of_inverse_bound
+#print axioms ExtendibilityPaper.Geometry.exists_smooth_localInverse_of_inverse_bound
+#print axioms ExtendibilityPaper.Geometry.isLocalHomeomorphOn_of_contDiffOn_of_inverse_bound

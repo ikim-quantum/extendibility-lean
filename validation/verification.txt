@@ -1,0 +1,184 @@
+PUBLICATION VERIFICATION - 16 NOVEMBER 2026
+
+This record and the accompanying guide were written by GPT (OpenAI).
+They and the project formalization have not been fully vetted by the paper's authors.
+
+Package checked in a separate checkout of the paper repository, under lean/.
+Paper base commit: 528168cc4fa4b2f4382096c3551b1a7a8a94d738
+arxiv/main.tex SHA-256: 6623a4da56d29a07c3e8ad1df4c8fd82bacdb1a894e5f122201925fe7676813e
+Source inventory: 1,999 Lean files (1,340 main, 4 CMI, 655 upstream QICLean).
+source-manifest.json SHA-256: bc0f9f7c0aab5a5546f6dd54c3c3bda885809e7119512ca501bb386d5aa653b2
+Every packaged Lean file matched its recorded SHA-256 and original source.
+QICLean copied files match clean upstream revision a0f5ebc0f241a2b9f403fb90f612999456665108.
+
+PASS - Main development: lake build with all 1,319 library roots/modules listed
+       explicitly (umbrella plus 1,318 modules); 10,443 jobs.
+PASS - Main standalone AxiomAudit.lean: 763 printed declaration dependency lists.
+       761 list propext, Classical.choice, Quot.sound;
+       2 list propext, Quot.sound.
+PASS - All 20 formalization/build/*.lean standalone diagnostic scripts.
+PASS - CMI project: lake build; 8,075 jobs.
+PASS - CMI AxiomAudit.lean: 4 declaration lists, all with the standard trio.
+PASS - QICLean default lake build; 9,612 jobs.
+PASS - Complete python3 lean/check.py run, including inventory and report parsers.
+
+No audited declaration depends on sorryAx or a custom theorem axiom.
+The supplied axiom lists are transitive and declaration-specific, not a claim
+that every unrelated upstream theorem is complete.
+
+Toolchains:
+  Main/QICLean: leanprover/lean4:v4.35.0-rc3
+  CMI: leanprover/lean4:v4.28.0
+All dependency revisions are pinned in the supplied Lake manifests.
+
+Existing compiled caches for the pinned dependencies and matching source
+artifacts were reused. Lake checked the relocated package against its inputs.
+This was not a cold rebuild of every dependency from the network. Temporary
+cache symlinks are excluded from the published Git tree.
+
+Publication cleanup: two nonexistent exploratory #check names were removed from
+formalization/build/ScheduleCheck.lean and replaced by an explanatory comment.
+That standalone diagnostic then passed. A requested readability pass improved
+comments and formatting in 17 public-interface files, with all executable
+source verified identical after stripping comments and whitespace. Trailing
+whitespace and surplus EOF blank lines were also removed in 29 authored files.
+These files overlap in part with the 17 interface files. All final sources
+were rebuilt and all diagnostics and axiom reports rerun after the cleanups.
+No theorem statement or proof changed. See readability.txt.
+
+The logs in this directory are the final successful records. Absolute local
+checkout paths, if present, are replaced by descriptive placeholders, and
+trailing whitespace in the saved logs is normalized. A fresh
+run of python3 lean/check.py writes new logs under ignored lean/.lake/verification/.
+
+The PDF was rendered and each of its four pages was visually inspected. Its
+result-to-paper correspondence and scope notes were reviewed against the Lean
+interfaces and the manuscript. This review is GPT-generated, not author vetting.
+
+LATER-SECTIONS CHECKPOINT - 19 NOVEMBER 2026
+
+The frozen source inventory contained 3,388 Lean files, including the final
+literal-neighborhood statement of Lemma 9.4. Its source-manifest.json SHA-256
+was 6bf2fe3dbf0c60c8bf67c46cf0a4577ad973c25c2ec7cfdeb15915fc1bbbde94.
+
+The complete pinned check.py run passed. The main build completed 11,841
+Lake jobs. MainLaterSections audited the transitive axiom dependencies of
+28,246 declarations against propext, Classical.choice and Quot.sound. The
+763-entry main axiom report, all 20 standalone diagnostics, the four-entry
+CMI axiom report, the CMI build and the QICLean build passed.
+
+The later manuscript-facing exports of 9.11 and 9.12 were built and
+axiom-checked separately after this checkpoint.
+
+19 November 2026, subsequent aggregate later-section build
+
+The pinned command lake build ExtendibilityPaper.MainLaterSections passed
+with 11,650 jobs. Its transitive audit checked 28,323 section declarations
+using the same three-axiom allowlist. The imports include the manuscript
+exports for 9.4, 9.11, 9.12 and 9.13. The umbrella source at this build
+had SHA-256 53fd8d3e94474afb5a10639c88f062d8212e37a5b583e002a0059f773a8ebf55.
+Standalone diagnostics belong to the preceding full publication check.
+
+19 November 2026, merging placements and selected witnesses
+
+The pinned aggregate later-sections build completed 11,704 jobs and
+checked the transitive axiom dependencies of 29,674 section declarations.
+The SHA-256 of MainLaterSections.lean at this build was
+b2099a95b438436b1455b129e872b4e5d1233cbd91209c5ef351e63e99f95f47.
+This inventory includes the selected-witness versions of 8.7 and 9.15,
+the common working scales and the physical bridge with its two native
+fillings for 9.16, and the abstract completion chain for Section 10.
+The native filling of the third boundary component and the end-to-end
+deduction of 9.16 were open at this checkpoint.
+
+Frozen placed-merging-host and selected-witness snapshot (19 November 2026)
+All publication checks passed. The source manifest covers 3,458 Lean files
+and has SHA-256 ae57969146540034e97e8beb12e0a09432d07c3f55ec2fa7f5874baa995c086f.
+The paper build completed 11,911 jobs and audited 30,061 section declarations.
+The full check includes the 763-entry main axiom report, standalone diagnostics,
+the four-entry CMI axiom report and the QIClean build. This snapshot predates
+the physical merging channel from a supplied working attachment.
+
+Theorem 9.16 complete (19 November 2026, 17:47 PST; entry by the Fable coordinator, Claude)
+All publication checks passed (python3 lean/check.py, pinned toolchains). The
+source manifest covers 3,510 Lean files and has SHA-256
+a02b4fdf8808c1ae0ded56578553c8cdb78ef56d159d9f59cd2cef6cc0a3114e.
+The paper build completed 11,963 jobs. MainLaterSections imports 1,510 section
+modules and audited the transitive axiom dependencies of 31,232 section
+declarations against propext, Classical.choice and Quot.sound. Its SHA-256 at
+this build was
+107a1a970836b68c97fbfb312c4bb550c2d8bcac8590b8ece9747c5ed71a4ee2.
+The full check includes the 763-entry main axiom report, all 20 standalone
+diagnostics, the four-entry CMI axiom report, the CMI build and the QICLean build.
+This inventory contains the native filling of the third boundary component
+(InnerCap.nativeThirdFilling) and the end-to-end Theorem 9.16 for the standard
+merging configurations with no residual hypothesis
+(SectionNine.StandardMerging.SmallRatio.merging_standard, in
+SectionNine/MergingStandardTheorem.lean). The Lean statement has thickness
+ratio a <= s/640, ambient dimension at least two, bounded local dimension, and
+rims tame by reach at least s. No source file contains the token sorry or an
+axiom declaration. The result-to-paper correspondence of the Section 7, 10 and
+11 modules has not been reviewed by the authors or by this coordinator.
+
+Comment-only change before the merge to master (20 November 2026, 08:09 PST; entry by the Fable coordinator, Claude)
+All publication checks passed (python3 lean/check.py, pinned toolchains). The
+module comment of SectionNine/MergingStandardTheorem.lean now refers to page 6
+of lean/lean-paper-guide.pdf; no declaration was changed. The source manifest
+covers 3,510 Lean files and has SHA-256
+fbbcd256d8315fbfab2bd8722e5abb736632432cd1755d7458d138169079c442.
+The paper build completed 11,963 jobs. MainLaterSections is unchanged (SHA-256
+107a1a970836b68c97fbfb312c4bb550c2d8bcac8590b8ece9747c5ed71a4ee2) and audited
+the transitive axiom dependencies of 31,232 section declarations against
+propext, Classical.choice and Quot.sound. The full check includes the 763-entry
+main axiom report, all 20 standalone diagnostics, the four-entry CMI axiom
+report, the CMI build and the QICLean build.
+
+Three further module comments corrected (20 November 2026, 08:21 PST; entry by the Fable coordinator, Claude)
+All publication checks passed (python3 lean/check.py, pinned toolchains). The
+module comments of SectionNine/ReverseBrouwerTheorem.lean,
+Geometry/SmoothReplacementAudit.lean and Quantum/CircuitInvarianceGlobal.lean
+were brought up to date; no declaration was changed. The source manifest
+covers 3,510 Lean files and has SHA-256
+55d80e11edd838ad977efc9bf9661b2543b72c78ac9bc0ec37b2091ccbd43351.
+The paper build completed 11,963 jobs, of which eleven modules were rebuilt.
+MainLaterSections is unchanged (SHA-256
+107a1a970836b68c97fbfb312c4bb550c2d8bcac8590b8ece9747c5ed71a4ee2) and audited
+the transitive axiom dependencies of 31,232 section declarations against
+propext, Classical.choice and Quot.sound. The full check includes the 763-entry
+main axiom report, all 20 standalone diagnostics, the four-entry CMI axiom
+report, the CMI build and the QICLean build.
+
+Manuscript citations in nine module comments corrected (20 November 2026, 09:29 PST; entry by the Fable coordinator, Claude)
+All publication checks passed (python3 lean/check.py, pinned toolchains). The
+module comments of MainLargeScaleA0.lean and of BoundaryGluing.lean,
+BoundaryGluingAbstract.lean, BoundaryGluingCollar.lean, BoundaryGluingTame.lean,
+ExtensionReference.lean, GluedSource.lean, MarkovDecomposition.lean and
+MergingFromBridge.lean in Quantum/ now cite the manuscript as main.tex by
+label; a path that is not in this repository and approximate line numbers were
+removed. No declaration was changed. The source manifest covers 3,510 Lean
+files and has SHA-256
+5149722ad8cab3a29efc5059cb9463a4d01aaee8eeb79d74ee3fa14d99ccd1ae.
+The paper build completed 11,963 jobs, of which 496 modules were rebuilt.
+MainLaterSections is unchanged (SHA-256
+107a1a970836b68c97fbfb312c4bb550c2d8bcac8590b8ece9747c5ed71a4ee2) and audited
+the transitive axiom dependencies of 31,232 section declarations against
+propext, Classical.choice and Quot.sound. The full check includes the 763-entry
+main axiom report, all 20 standalone diagnostics, the four-entry CMI axiom
+report, the CMI build and the QICLean build.
+
+Move to a separate repository (20 November 2026, 16:11 PST; entry by Claude)
+All publication checks passed (python3 check.py, pinned toolchains) in the new
+repository, whose root is the former lean/ folder of the manuscript repository.
+Commands and paths in the README, the guide and the coverage notes no longer
+have the lean/ prefix; earlier entries of this file keep the commands as they
+were run. One module comment (SectionNine/MergingStandardTheorem.lean) was
+changed for the same reason; no declaration was changed. The source manifest
+covers 3,510 Lean files and has SHA-256
+de8229f1899ee1531e75d2d4579c40e2ad4a7cf82ed783fbd23b46217321eb1c.
+The paper build completed 11,963 jobs, of which three modules were rebuilt.
+MainLaterSections is unchanged (SHA-256
+107a1a970836b68c97fbfb312c4bb550c2d8bcac8590b8ece9747c5ed71a4ee2) and audited
+the transitive axiom dependencies of 31,232 section declarations against
+propext, Classical.choice and Quot.sound. The full check includes the 763-entry
+main axiom report, all 20 standalone diagnostics, the four-entry CMI axiom
+report, the CMI build and the QICLean build.

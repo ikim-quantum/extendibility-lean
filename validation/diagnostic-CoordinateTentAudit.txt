@@ -1,0 +1,12 @@
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.coordinateTent_lipschitzWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.coordinateTent_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.coordinateTent_tsupport_subset_boundaryClosedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.half_radius_le_coordinateTent_of_boundaryEDist_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

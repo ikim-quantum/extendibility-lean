@@ -1,0 +1,3 @@
+import ExtendibilityPaper.Quantum.MarkovGluing
+#print axioms ExtendibilityPaper.MarkovGluing.merging_universal
+#print axioms ExtendibilityPaper.MarkovGluing.merging

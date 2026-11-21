@@ -1,0 +1,10 @@
+import ExtendibilityPaper.Geometry.WorkingCollarUniformLocal
+
+#print axioms ExtendibilityPaper.Geometry.lipschitzOnWith_of_two_sides
+#print axioms ExtendibilityPaper.Geometry.exists_uniform_injOn_of_two_sided_derivative
+#print axioms ExtendibilityPaper.Geometry.continuousWithinAt_composed_tangent
+#print axioms ExtendibilityPaper.Geometry.TameParameterSpace.Point.continuousAt_outerGraphDerivative
+#print axioms ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerGraphDerivative_injective
+#print axioms ExtendibilityPaper.Geometry.TameParameterSpace.Point.outerSource_eventually_injOn_open
+#print axioms ExtendibilityPaper.Geometry.TameParameterSpace.Point.inwardSource_eventually_injOn_open
+#print axioms ExtendibilityPaper.Geometry.WorkingCollar.InwardSmooth.exists_uniform_signedSource_injOn

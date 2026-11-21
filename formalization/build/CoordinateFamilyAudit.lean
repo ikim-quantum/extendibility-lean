@@ -1,0 +1,5 @@
+import ExtendibilityPaper.Geometry.TameGrowthCoordinateFamily
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_total_ge_half
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_active_card_le
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_normalized_partialSum_lipschitz
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_support_normalized

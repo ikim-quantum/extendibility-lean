@@ -1,0 +1,7 @@
+import ExtendibilityPaper.Geometry.TameGrowthColoring
+#print axioms ExtendibilityPaper.Geometry.colorable_of_degree_lt
+#print axioms ExtendibilityPaper.Geometry.colorable_of_degree_le_sub_one
+#print axioms ExtendibilityPaper.Geometry.exists_independent_layers
+#print axioms ExtendibilityPaper.Geometry.exists_separated_coloring
+#print axioms ExtendibilityPaper.Geometry.exists_separated_layers
+#print axioms ExtendibilityPaper.Geometry.exists_disjoint_ball_layers

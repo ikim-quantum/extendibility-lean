@@ -1,0 +1,12 @@
+'ExtendibilityPaper.Geometry.normalizedDiskMap_displacement_lipschitzOnWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.normalizedPhysicalSheet_displacement_lipschitzOnWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.physicalSheet_closedDisk_eq_normalized_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.LocalBoundaryGraph.coordinateTent_support_eq_rescaled_unitDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

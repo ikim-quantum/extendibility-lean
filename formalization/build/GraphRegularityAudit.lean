@@ -1,0 +1,5 @@
+import ExtendibilityPaper.Geometry.TameGrowthGraphRegularity
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.graphSectionExtension_contMDiffOn
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.ambientGraph_hasFDerivWithinAt
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.graphHeight_lipschitzOnWith
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.exists_smooth_graph_of_open_section

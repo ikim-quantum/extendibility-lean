@@ -1,0 +1,4 @@
+import ExtendibilityPaper.Geometry.TameGrowthBilipschitzPacking
+#print axioms ExtendibilityPaper.Geometry.local_bilipschitz_index_card_le_packingBound
+#print axioms ExtendibilityPaper.Geometry.local_bilipschitz_close_filter_card_le_of_lipschitz
+#print axioms ExtendibilityPaper.Geometry.exists_net_and_layers_of_local_bilipschitz_charts

@@ -1,0 +1,6 @@
+import ExtendibilityPaper.Geometry.TameGrowthLiftRegularity
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_contMDiffOn
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_hasMFDerivWithinAt
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.projectedLift_derivative_eq
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.affineProjectedLift_velocity
+#print axioms ExtendibilityPaper.Geometry.ImmersedRegion.affineProjectedLift_derivative_data

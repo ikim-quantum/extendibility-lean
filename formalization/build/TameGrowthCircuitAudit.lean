@@ -1,0 +1,8 @@
+import ExtendibilityPaper.Geometry.TameGrowthCircuit
+#print axioms ExtendibilityPaper.Geometry.Gate.transforms_iff
+#print axioms ExtendibilityPaper.Geometry.Layer.transforms_iff
+#print axioms ExtendibilityPaper.Geometry.Circuit.transforms_append_iff
+#print axioms ExtendibilityPaper.Geometry.Circuit.transforms_runMax
+#print axioms ExtendibilityPaper.Geometry.Circuit.cone_near
+#print axioms ExtendibilityPaper.Geometry.Circuit.cone_ball_diameter_bound
+#print axioms ExtendibilityPaper.Geometry.Circuit.cone_near_of_closedBall_supports

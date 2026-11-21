@@ -1,0 +1,12 @@
+'ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_total_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_active_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_normalized_partialSum_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendibilityPaper.Geometry.ImmersedRegion.coordinateFamily_support_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
